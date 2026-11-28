@@ -1,0 +1,1158 @@
+[
+  {
+    "id": "f06",
+    "title": "Find Your Way Back",
+    "theme": "Navigation",
+    "subtitle": "Read the map before choosing a path.",
+    "briefing": "A park map, a fork, and a familiar sign are your clues this morning. Read directions, judge a slope, and choose when to retrace a known path. The goal is a clear plan, not the fastest guess.",
+    "concept": "Use direction, map scale, and known landmarks together.",
+    "takeaway": "A shorter line on a map is not always a usable route.",
+    "questions": [
+      {
+        "id": "f06-q1",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Point the map",
+        "prompt": "Which direction takes you from the bench to the gate?",
+        "evidence": [
+          "North is at the top of this map.",
+          "The gate is directly left of the bench."
+        ],
+        "teach": "The four main directions are north, east, south, and west. On a north-up map, west is left and east is right.",
+        "hints": [
+          "Find north first.",
+          "You need the name for left on this map.",
+          "Left on a north-up map is west."
+        ],
+        "explanation": "The gate is west of the bench because this map has north at the top.",
+        "misconception": "Left means west only after you know the map orientation.",
+        "options": [
+          {
+            "id": "a",
+            "text": "North"
+          },
+          {
+            "id": "b",
+            "text": "West"
+          },
+          {
+            "id": "c",
+            "text": "South"
+          },
+          {
+            "id": "d",
+            "text": "East"
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f06-q2",
+        "type": "number",
+        "skill": "geometry",
+        "label": "Use the scale",
+        "prompt": "How long is the marked trail in meters?",
+        "evidence": [
+          "Map scale: 1 centimeter represents 200 meters.",
+          "The marked trail measures 3 centimeters along its bends."
+        ],
+        "teach": "A map scale connects a small map distance to a real distance. Multiply the map length by the distance represented by each centimeter.",
+        "hints": [
+          "Use the distance for each centimeter.",
+          "Multiply 3 by 200.",
+          "3 × 200 = 600 meters."
+        ],
+        "explanation": "The trail is 600 meters long: 3 × 200 = 600. Its bends were already included in the measurement.",
+        "misconception": "Measuring only between the endpoints would miss bends in the trail.",
+        "answer": 600,
+        "unit": "meters",
+        "tolerance": 0.001,
+        "verification": {
+          "operation": "multiply",
+          "operands": [
+            3,
+            200
+          ]
+        }
+      },
+      {
+        "id": "f06-q3",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Read the slope",
+        "prompt": "Which section has the gentler slope?",
+        "evidence": [
+          "Both map sections use the same scale and height steps.",
+          "Section A: height lines close together.",
+          "Section B: height lines farther apart."
+        ],
+        "teach": "Contour lines join places at the same height. With the same height steps and map scale, wider gaps mean the land rises more gradually.",
+        "hints": [
+          "Compare the gaps between height lines.",
+          "Close lines mean a quicker height change over the ground.",
+          "The wider gaps in B show a gentler slope."
+        ],
+        "explanation": "B gains the same height over more ground, so it has the gentler slope. This alone does not prove a trail is open.",
+        "misconception": "A gentle slope is not a guarantee of a clear or safe path.",
+        "options": [
+          {
+            "id": "a",
+            "text": "A"
+          },
+          {
+            "id": "b",
+            "text": "Both are equally steep"
+          },
+          {
+            "id": "c",
+            "text": "Neither map gives any slope clue"
+          },
+          {
+            "id": "d",
+            "text": "B"
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "f06-q4",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Return to a known point",
+        "prompt": "Which plan uses the strongest route information?",
+        "evidence": [
+          "You reached this fork on the marked blue trail.",
+          "The blue trail behind you remains open and safe.",
+          "A faint path ahead is not on the map."
+        ],
+        "teach": "A known route gives you information about where it leads and what you already passed. An unmarked shortcut adds uncertainty rather than removing it.",
+        "hints": [
+          "Which route has already been checked?",
+          "The faint path might not reconnect.",
+          "Retrace the safe blue trail to the last known sign."
+        ],
+        "explanation": "Retracing the safe blue trail returns you to a known point without gambling on an unmapped path.",
+        "misconception": "A path that points roughly home may still lead somewhere else.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Retrace the blue trail to the last known sign."
+          },
+          {
+            "id": "b",
+            "text": "Take the faint path because it points downhill."
+          },
+          {
+            "id": "c",
+            "text": "Leave the trail and follow a straight line."
+          },
+          {
+            "id": "d",
+            "text": "Choose whichever route looks shortest."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "f06-q5",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "When the return changes",
+        "prompt": "What is the best next step?",
+        "evidence": [
+          "The route back now crosses rising floodwater.",
+          "You are on safe, dry ground beside a numbered trail post.",
+          "Your phone has service."
+        ],
+        "teach": "A known route is useful only while it remains safe. If it becomes hazardous, stop on safe ground, report your location, and get help choosing what comes next.",
+        "hints": [
+          "Do not treat the earlier plan as a rule forever.",
+          "Rising water changes the route.",
+          "Stay clear of the water and contact park staff or a trusted adult."
+        ],
+        "explanation": "Do not cross floodwater. From safe ground, contact park staff or a trusted adult and give the trail-post number. Call 911 for immediate danger.",
+        "misconception": "Retracing a route does not mean following it into a new hazard.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cross before it gets deeper."
+          },
+          {
+            "id": "b",
+            "text": "Try an unmapped shortcut alone."
+          },
+          {
+            "id": "c",
+            "text": "Stay clear and call for help with your location."
+          },
+          {
+            "id": "d",
+            "text": "Walk beside the flooded channel to find a crossing."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f06-q6",
+        "type": "reflect",
+        "skill": "reasoning",
+        "label": "Explain your next move",
+        "prompt": "Choose a plan and name one fact that could change it.",
+        "evidence": [
+          "You are at a signed junction on safe ground.",
+          "One familiar trail leads back to the visitor center.",
+          "Park staff can answer your call."
+        ],
+        "teach": "A useful plan includes a reason and a change point: new information that would make you reconsider. More than one cautious plan can make sense.",
+        "hints": [
+          "Choose an action you can explain.",
+          "You could retrace the familiar trail or ask staff first.",
+          "Name a closure, new hazard, or staff instruction that would change your plan."
+        ],
+        "explanation": "Returning by the familiar trail or contacting staff first can both be reasonable. Explain how the available facts support your choice.",
+        "misconception": "A good decision need not pretend the situation can never change.",
+        "exemplar": "I would ask staff to confirm the familiar trail is open, then return that way. A closure would change my plan.",
+        "rubric": [
+          "Connects a reasonable next step to the known route or available help.",
+          "Names a specific new fact that would change the plan."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Weather Service: During a Flood",
+        "url": "https://www.weather.gov/safety/flood-during"
+      },
+      {
+        "title": "National Park Service: Hike Smart",
+        "url": "https://www.nps.gov/articles/hiking-safety.htm"
+      }
+    ]
+  },
+  {
+    "id": "f07",
+    "title": "Pack for the Weather",
+    "theme": "Outdoor basics",
+    "subtitle": "Choose useful gear, not just more gear.",
+    "briefing": "Your crew is planning a short park outing. Sort the clothing, read the weather update, and check a shelter spot. There is one packing puzzle, then a chance to explain your own priorities.",
+    "concept": "Match clothing, shelter, and packing choices to the conditions.",
+    "takeaway": "Keep useful protection and remove duplication before cutting essentials.",
+    "questions": [
+      {
+        "id": "f07-q1",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Layers you can change",
+        "prompt": "Which clothing plan best matches this forecast?",
+        "evidence": [
+          "Cool morning, warmer afternoon.",
+          "Light rain is possible.",
+          "The walk has several uphill sections."
+        ],
+        "teach": "Layers let you adjust warmth as conditions change. A rain layer helps keep clothing dry. Extra warmth is useful, but overheating and wet clothing can become problems too.",
+        "hints": [
+          "The weather will change during the outing.",
+          "Choose clothing you can add or remove.",
+          "An adjustable warm layer and rain layer match the forecast."
+        ],
+        "explanation": "Adjustable layers handle the cool start, warmer afternoon, and possible rain better than a single heavy item.",
+        "misconception": "The warmest outfit at the start is not always best for the whole walk.",
+        "options": [
+          {
+            "id": "a",
+            "text": "One thick coat with nothing underneath."
+          },
+          {
+            "id": "b",
+            "text": "A warm layer you can remove, plus a rain layer."
+          },
+          {
+            "id": "c",
+            "text": "Only a thin shirt because afternoon is warmer."
+          },
+          {
+            "id": "d",
+            "text": "More heavy clothing with no way to keep rain off."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f07-q2",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "A shelter spot",
+        "prompt": "Which listed spot avoids both warning signs?",
+        "evidence": [
+          "Spot A: a low channel where rainwater collects.",
+          "Spot B: flat, higher ground away from dead trees.",
+          "Spot C: beneath a large dead tree."
+        ],
+        "teach": "A dry-looking channel can fill when rain arrives. Dead trees or branches can fall. A shelter site needs checks for water and overhead hazards, not just a level surface.",
+        "hints": [
+          "Check water and overhead hazards separately.",
+          "A and C each have a stated hazard.",
+          "B avoids the channel and the dead tree."
+        ],
+        "explanation": "B avoids both listed hazards. You would still check the site and weather before using it.",
+        "misconception": "Flat ground is not enough if water or falling branches threaten it.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Spot A"
+          },
+          {
+            "id": "b",
+            "text": "Spot C"
+          },
+          {
+            "id": "c",
+            "text": "All three are equally suitable"
+          },
+          {
+            "id": "d",
+            "text": "Spot B"
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "f07-q3",
+        "type": "fit",
+        "skill": "geometry",
+        "label": "Fit the rain pouch",
+        "prompt": "Which orientation fits the rain pouch inside the empty rectangular pocket?",
+        "evidence": [
+          "Pocket: 8 units wide, 5 units high.",
+          "Pouch: 7 units wide, 4 units high.",
+          "The pouch stays flat; no folding or diagonal placement."
+        ],
+        "teach": "Check width and height separately. A quarter-turn swaps them. The pouch must fit within both pocket dimensions at once.",
+        "hints": [
+          "Compare each side with the matching pocket side.",
+          "As shown, 7 fits within 8 and 4 within 5.",
+          "Turned, the height would be 7, too tall for 5."
+        ],
+        "explanation": "The original orientation fits. Rotating gives width 4 and height 7, which exceeds the pocket height.",
+        "misconception": "Enough total area does not guarantee the sides fit.",
+        "board": {
+          "width": 8,
+          "height": 5
+        },
+        "piece": {
+          "width": 7,
+          "height": 4
+        },
+        "answer": "original"
+      },
+      {
+        "id": "f07-q4",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Choose drinking water",
+        "prompt": "Your bottle is empty. Which source is already identified as safe drinking water?",
+        "evidence": [
+          "A park refill tap is clearly marked DRINKING WATER.",
+          "A nearby stream looks clear.",
+          "A rain barrel has no drinking-water label."
+        ],
+        "teach": "Clear-looking water can still contain things that make you sick. Use water known to be safe to drink. Water from an uncertain source needs proper treatment, not just a quick look.",
+        "hints": [
+          "Look for a source identified as drinking water.",
+          "Clear appearance does not show whether water is safe.",
+          "The refill tap is marked DRINKING WATER."
+        ],
+        "explanation": "Use the drinking-water tap. The stream and unmarked barrel are not established drinking sources just because the water looks clear.",
+        "misconception": "Clear water is not the same as safe drinking water.",
+        "options": [
+          {
+            "id": "a",
+            "text": "The clear stream"
+          },
+          {
+            "id": "b",
+            "text": "The unmarked rain barrel"
+          },
+          {
+            "id": "c",
+            "text": "The tap marked DRINKING WATER"
+          },
+          {
+            "id": "d",
+            "text": "Whichever water has no smell"
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f07-q5",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Notice your feet early",
+        "prompt": "What is the useful response to the first rubbing spot?",
+        "evidence": [
+          "A walker notices rubbing at one heel.",
+          "There is a safe place to pause.",
+          "A spare pair of dry socks is available."
+        ],
+        "teach": "Small discomforts can become larger problems if ignored. An early pause lets you check shoe fit and whether socks are wet or bunched before continuing.",
+        "hints": [
+          "The rubbing is new information.",
+          "Use the safe pause to check the cause.",
+          "Check shoe fit and socks, and tell the accompanying adult."
+        ],
+        "explanation": "Pause, check the shoe and socks, and tell the adult. Use dry socks if needed; do not simply push through worsening discomfort.",
+        "misconception": "Ignoring an early problem does not make it disappear.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Pause and check the shoe and sock."
+          },
+          {
+            "id": "b",
+            "text": "Walk faster to finish before it hurts."
+          },
+          {
+            "id": "c",
+            "text": "Wait until walking becomes difficult."
+          },
+          {
+            "id": "d",
+            "text": "Assume every rubbing spot means the outing must end."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "f07-q6",
+        "type": "reflect",
+        "skill": "reasoning",
+        "label": "Lighten the pack wisely",
+        "prompt": "What would you leave behind first, and what information would you check before removing anything else?",
+        "evidence": [
+          "Packed: water, rain layer, spare dry socks, basic first-aid kit.",
+          "Also packed: two large books and duplicate game accessories.",
+          "An adult is checking shared equipment."
+        ],
+        "teach": "Start with items that do not serve the outing. Shared equipment can reduce duplication, but confirm who carries it before taking it out of your own pack.",
+        "hints": [
+          "Look for optional duplicates first.",
+          "Protect the items matched to weather and basic needs.",
+          "Explain your first removal and one check with the adult."
+        ],
+        "explanation": "Books or duplicate game accessories are reasonable first removals. Further cuts depend on conditions and confirmed shared equipment.",
+        "misconception": "Packing light is not the same as removing whatever is heaviest.",
+        "exemplar": "I would leave one or both books and the duplicate accessories. Before removing shared supplies, I would confirm what the adult carries.",
+        "rubric": [
+          "Justifies removing optional or duplicate items before basic protection.",
+          "Identifies useful missing information before making further cuts."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Weather Service: During a Flood",
+        "url": "https://www.weather.gov/safety/flood-during"
+      },
+      {
+        "title": "National Park Service: Hike Smart",
+        "url": "https://www.nps.gov/articles/hiking-safety.htm"
+      }
+    ]
+  },
+  {
+    "id": "f08",
+    "title": "A Small Problem Before It Grows",
+    "theme": "Equipment and physics",
+    "subtitle": "Catch a small fault while it is easy to handle.",
+    "briefing": "A community tool cart needs a quick check before an outdoor event. Look for small faults, think about a flashlight circuit, and compare two ramps. One missing length helps repair a paper equipment label.",
+    "concept": "Use checks and simple physical models to prevent avoidable problems.",
+    "takeaway": "Check before use, isolate one change, and report what remains uncertain.",
+    "questions": [
+      {
+        "id": "f08-q1",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Check before loading",
+        "prompt": "Which finding deserves attention before the cart is loaded?",
+        "evidence": [
+          "The cart is empty during the check.",
+          "One wheel bracket visibly moves where it should be fixed.",
+          "The paint is scratched but the frame is intact."
+        ],
+        "teach": "A check is most useful before equipment carries a load. A loose supporting part matters more than a cosmetic mark. Report it and keep the cart out of use until checked.",
+        "hints": [
+          "Distinguish appearance from support.",
+          "The wheel bracket holds part of the cart together.",
+          "Keep the cart unloaded and report the loose bracket."
+        ],
+        "explanation": "The moving bracket could affect support. Leave the cart unloaded and have the responsible adult check it.",
+        "misconception": "A cart that rolls while empty is not automatically ready for a load.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Polish the scratches first."
+          },
+          {
+            "id": "b",
+            "text": "Load it to see whether the bracket holds."
+          },
+          {
+            "id": "c",
+            "text": "Keep it unloaded and report the loose bracket."
+          },
+          {
+            "id": "d",
+            "text": "Ignore the bracket because the frame looks intact."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f08-q2",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "A flashlight check",
+        "prompt": "Which is the best first check for this flashlight?",
+        "evidence": [
+          "It is a small, battery-powered flashlight.",
+          "It worked before its batteries were replaced.",
+          "The case has printed + and - battery marks."
+        ],
+        "teach": "Battery direction matters. The plus and minus marks show how the batteries belong in the case. Start with a simple check tied to the most recent change.",
+        "hints": [
+          "What changed just before it stopped working?",
+          "The printed marks provide a direct check.",
+          "Compare each battery direction with the case marks."
+        ],
+        "explanation": "Check battery direction against the printed marks first. A failure after replacement does not yet prove the bulb is broken.",
+        "misconception": "The timing of a fault suggests a check, not a certain diagnosis.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Check battery direction against the case marks."
+          },
+          {
+            "id": "b",
+            "text": "Declare the bulb broken."
+          },
+          {
+            "id": "c",
+            "text": "Try random battery types."
+          },
+          {
+            "id": "d",
+            "text": "Assume the switch must be faulty."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "f08-q3",
+        "type": "choice",
+        "skill": "physics",
+        "label": "A path for current",
+        "prompt": "The model switch starts open. Why is the bulb off?",
+        "evidence": [
+          "The model has a charged battery, bulb, wires, and one switch.",
+          "All parts work and all wire connections are sound.",
+          "The switch is open."
+        ],
+        "teach": "A circuit is a path for electric current. In this simple model, an open switch breaks the path. Closing it connects the path through the bulb.",
+        "hints": [
+          "Look for a break in the path.",
+          "An open switch is a gap.",
+          "The current has no complete path through the bulb."
+        ],
+        "explanation": "The open switch breaks the only path. Given the stated working parts, closing the model switch completes the circuit.",
+        "misconception": "A charged battery alone does not guarantee a complete circuit.",
+        "options": [
+          {
+            "id": "a",
+            "text": "The battery has no energy."
+          },
+          {
+            "id": "b",
+            "text": "The wires are too colorful."
+          },
+          {
+            "id": "c",
+            "text": "The bulb needs a second open switch."
+          },
+          {
+            "id": "d",
+            "text": "The switch breaks the current path."
+          }
+        ],
+        "answer": "d",
+        "diagram": "circuit"
+      },
+      {
+        "id": "f08-q4",
+        "type": "choice",
+        "skill": "physics",
+        "label": "Compare two ramps",
+        "prompt": "What changes when you use the longer, gentler ramp?",
+        "evidence": [
+          "Both ramps raise the same crate to the same height.",
+          "Ramp A is longer and less steep than ramp B.",
+          "Ignore friction; each push is steady and along the ramp."
+        ],
+        "teach": "A ramp trades pushing distance for force. In this ideal comparison, a longer, gentler ramp needs less force over more distance. It does not remove the work of lifting the crate.",
+        "hints": [
+          "The final height is the same.",
+          "A longer ramp spreads the height gain over more distance.",
+          "A needs less force, but the push lasts over a longer distance."
+        ],
+        "explanation": "A needs less force over a longer distance. With friction ignored, the lifting work is the same for both ramps.",
+        "misconception": "Less force does not mean less distance or no work.",
+        "options": [
+          {
+            "id": "a",
+            "text": "A needs less force over a shorter distance."
+          },
+          {
+            "id": "b",
+            "text": "A needs less force over a longer distance."
+          },
+          {
+            "id": "c",
+            "text": "A eliminates the work of lifting."
+          },
+          {
+            "id": "d",
+            "text": "Both require the same force because the height matches."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f08-q5",
+        "type": "number",
+        "skill": "algebra",
+        "label": "Finish the paper label",
+        "prompt": "What length belongs in the blank on this two-piece paper label?",
+        "evidence": [
+          "Finished label: 18 centimeters long.",
+          "First piece: 11 centimeters long.",
+          "No overlap or gap: 11 + blank = 18."
+        ],
+        "teach": "The whole length includes both pieces. Subtract the known piece to find the missing length. Then add the two pieces to check the result.",
+        "hints": [
+          "The blank is only part of the label.",
+          "Subtract 11 from 18.",
+          "18 - 11 = 7; check 11 + 7 = 18."
+        ],
+        "explanation": "The missing piece is 7 centimeters long. Adding 11 and 7 gives the required 18 centimeters.",
+        "misconception": "The finished label length is not the length of its second piece.",
+        "answer": 7,
+        "unit": "centimeters",
+        "tolerance": 0.001,
+        "verification": {
+          "operation": "subtract",
+          "operands": [
+            18,
+            11
+          ]
+        }
+      },
+      {
+        "id": "f08-q6",
+        "type": "reflect",
+        "skill": "reasoning",
+        "label": "Plan a useful check",
+        "prompt": "Which problem would you deal with first, and what would you report rather than guess?",
+        "evidence": [
+          "The cart has a loose wheel bracket.",
+          "A flashlight still fails after its battery direction is checked.",
+          "There is time to ask the event organizer for replacements."
+        ],
+        "teach": "Priority depends on the consequence of failure and whether equipment will be used. A report should separate a visible fault from an unconfirmed cause.",
+        "hints": [
+          "Think about what happens if each item fails.",
+          "Keep faulty equipment out of use and request a checked replacement.",
+          "Report the loose bracket and the flashlight check without inventing a diagnosis."
+        ],
+        "explanation": "Addressing the cart first is sensible if loading is next. The flashlight may come first if lighting is immediately needed. Explain the use and avoid guessing a cause.",
+        "misconception": "Prioritizing does not mean declaring an unchecked item safe.",
+        "exemplar": "If loading is next, I would keep the cart unloaded and request another. I would report that the flashlight stayed off after checking battery direction.",
+        "rubric": [
+          "Connects a reasonable priority to upcoming use or consequences.",
+          "Reports an observed fault and an attempted check without claiming an unproved cause."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f09",
+    "title": "When Help Takes Time",
+    "theme": "Emergency judgment",
+    "subtitle": "Keep the scene safe and make the call useful.",
+    "briefing": "Your job is to recognize when help is needed and pass on clear information. These short scenes ask where to wait, what not to approach, and when a changed condition should change the plan.",
+    "concept": "Check the scene, get appropriate help, and update the plan when conditions change.",
+    "takeaway": "Useful help starts with staying out of the hazard and giving a clear location.",
+    "questions": [
+      {
+        "id": "f09-q1",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Notice the immediate threat",
+        "prompt": "Which scene needs a 911 call now?",
+        "evidence": [
+          "Scene A: a person is unresponsive after collapsing.",
+          "Scene B: a backpack zipper is stuck.",
+          "Scene C: someone forgot a raincoat indoors."
+        ],
+        "teach": "Unresponsive means the person does not respond when spoken to. A collapse with no response can be life-threatening. From a safe place, call 911 and follow the dispatcher while alerting a trusted adult.",
+        "hints": [
+          "Look for a possible immediate threat to life.",
+          "The collapsed person is not responding.",
+          "Scene A needs emergency help, not just an equipment fix."
+        ],
+        "explanation": "Scene A needs a prompt 911 call from a safe place. Alert a trusted adult and follow the dispatcher rather than guessing what happened.",
+        "misconception": "You do not need a certain diagnosis before calling about an immediate life threat.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Scene B"
+          },
+          {
+            "id": "b",
+            "text": "Scene C"
+          },
+          {
+            "id": "c",
+            "text": "All three need identical responses"
+          },
+          {
+            "id": "d",
+            "text": "Scene A"
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "f09-q2",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Do not enter the hazard",
+        "prompt": "What should you do first?",
+        "evidence": [
+          "A fallen power line lies across a path.",
+          "Someone on the far side can hear you.",
+          "You are well away from the line on safe ground."
+        ],
+        "teach": "A fallen wire may still carry dangerous electricity. Do not touch it, nearby objects, or enter the area. Call 911 from safety and warn others to stay away.",
+        "hints": [
+          "You cannot tell electrical safety by looking.",
+          "Do not approach the wire or cross it.",
+          "Stay away, warn the other person, and call 911."
+        ],
+        "explanation": "Stay away and call 911. Speaking from a safe place can warn the other person without entering the hazard.",
+        "misconception": "A still or silent wire is not proof that it is harmless.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Stay away, warn others, and call 911."
+          },
+          {
+            "id": "b",
+            "text": "Move the line with a branch."
+          },
+          {
+            "id": "c",
+            "text": "Step over it without touching it."
+          },
+          {
+            "id": "d",
+            "text": "Approach to see whether it sparks."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "f09-q3",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Make the first message useful",
+        "prompt": "Which opening gives the dispatcher useful facts?",
+        "evidence": [
+          "You are at Elm Park, east gate, beside the red shelter.",
+          "An adult collapsed and is not responding to speech.",
+          "You are calling from a safe place."
+        ],
+        "teach": "Start with the location and what happened. Report what you can observe, not a diagnosis. Stay on the line and answer the dispatcher’s questions.",
+        "hints": [
+          "Help needs a place to go.",
+          "Describe the collapse and lack of response.",
+          "Choose the message with the exact location and observed problem."
+        ],
+        "explanation": "The exact gate, landmark, and observed problem help the dispatcher locate the scene and ask the next questions.",
+        "misconception": "A guessed medical cause is less useful than accurate observations.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Something happened somewhere in the park."
+          },
+          {
+            "id": "b",
+            "text": "It is probably a specific disease; send help."
+          },
+          {
+            "id": "c",
+            "text": "Elm Park east gate, red shelter: an adult collapsed and is not responding."
+          },
+          {
+            "id": "d",
+            "text": "Come quickly; I will hang up to save time."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f09-q4",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Wait where help expects you",
+        "prompt": "What is the best plan while waiting?",
+        "evidence": [
+          "Help has your location at a staffed visitor center.",
+          "The building is safe, dry, and outside the warning area.",
+          "Staff are with you; no evacuation order applies."
+        ],
+        "teach": "Moving can make you harder to find. Staying at a safe, known location is often better than wandering. Tell the dispatcher or responsible adult if conditions change.",
+        "hints": [
+          "The current location is safe and known.",
+          "There is no instruction to leave.",
+          "Wait with staff and keep the contact updated."
+        ],
+        "explanation": "Wait with staff at the known safe location. A new hazard or official instruction could change this plan.",
+        "misconception": "Waiting is a choice based on conditions, not a rule to stay anywhere at any cost.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Leave quietly to look for the responders."
+          },
+          {
+            "id": "b",
+            "text": "Wait with staff and keep the contact updated."
+          },
+          {
+            "id": "c",
+            "text": "Walk toward the warning area for a better view."
+          },
+          {
+            "id": "d",
+            "text": "Change meeting places without telling anyone."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f09-q5",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "When staying is no longer safe",
+        "prompt": "Which new fact means the waiting plan must change?",
+        "evidence": [
+          "You are waiting in a previously safe building.",
+          "A responsible official now orders that building evacuated.",
+          "Staff have identified an open route to the meeting point."
+        ],
+        "teach": "A plan must respond to new hazards and instructions. Follow the evacuation direction using the stated safe route, and update responders about the new location when safe.",
+        "hints": [
+          "The original plan depended on the building remaining safe.",
+          "An evacuation order changes that condition.",
+          "Leave with staff by the directed route and update the contact."
+        ],
+        "explanation": "Follow the evacuation order with staff and update the contact from safety. Remaining easy to find does not justify staying in a threatened place.",
+        "misconception": "A previous instruction to wait does not override a new evacuation order.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Stay because responders know the old location."
+          },
+          {
+            "id": "b",
+            "text": "Choose a different route without telling staff."
+          },
+          {
+            "id": "c",
+            "text": "Wait until you can personally prove the danger."
+          },
+          {
+            "id": "d",
+            "text": "Leave with staff as directed and update your location."
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "f09-q6",
+        "type": "reflect",
+        "skill": "reasoning",
+        "label": "Choose between safe options",
+        "prompt": "Would you wait here or move with staff? Explain your choice and what you would confirm first.",
+        "evidence": [
+          "You are safe with staff at a park office.",
+          "A nearby community center is also reported safe.",
+          "Your pickup adult knows only the park-office location."
+        ],
+        "teach": "Both staying and moving may be reasonable when places are safe. Consider communication, supervision, and travel conditions. Confirm the plan before changing the meeting place.",
+        "hints": [
+          "Compare what each option changes.",
+          "Moving needs a confirmed route and a location update.",
+          "Waiting needs confirmation that the office can remain open and safe."
+        ],
+        "explanation": "Waiting keeps the known pickup point. Moving with staff can also work if the route, destination, and pickup update are confirmed.",
+        "misconception": "There is not always one correct choice when the important facts are still incomplete.",
+        "exemplar": "I would wait at the office if staff can stay. If they must close it, I would confirm the route and tell my pickup adult before moving with staff.",
+        "rubric": [
+          "Connects waiting or supervised movement to safety and communication.",
+          "Identifies a useful confirmation or changed condition before committing."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "National 911 Program: Calling 911",
+        "url": "https://www.911.gov/calling-911/"
+      },
+      {
+        "title": "National Weather Service: Downed Power Lines and Power Outage Safety",
+        "url": "https://www.weather.gov/arx/powerprep"
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "title": "The Crew Chief Test",
+    "theme": "Practical reasoning",
+    "subtitle": "Notice the fault and ask for a testable plan.",
+    "briefing": "A crew chief does not need to build every part to make a good call. Read a symptom report, check a packing layout, and test one tiny AI plan. Finish by deciding what evidence your crew needs next.",
+    "concept": "Give clear conditions, separate symptoms from causes, and test a proposed plan.",
+    "takeaway": "A useful report says what happened, what was expected, and under which conditions.",
+    "questions": [
+      {
+        "id": "f10-q1",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Tell the mechanic what happened",
+        "prompt": "Which report helps a mechanic reproduce the problem?",
+        "evidence": [
+          "A handcart clicks only when its left wheel turns.",
+          "The click began after the cart crossed rough paving.",
+          "No one has inspected the wheel yet."
+        ],
+        "teach": "A symptom is what you notice, such as a click. A diagnosis names a cause. A useful report gives the symptom and conditions without treating an untested cause as certain.",
+        "hints": [
+          "Choose a report someone could check.",
+          "Keep the wheel detail and when the sound occurs.",
+          "Describe the click without declaring a broken part."
+        ],
+        "explanation": "The wheel-specific report gives a repeatable condition while leaving the cause open for inspection.",
+        "misconception": "A sound after a bump does not identify exactly which part failed.",
+        "options": [
+          {
+            "id": "a",
+            "text": "The axle is definitely broken."
+          },
+          {
+            "id": "b",
+            "text": "The cart is bad."
+          },
+          {
+            "id": "c",
+            "text": "The left wheel clicks when it turns, starting after rough paving; cause unknown."
+          },
+          {
+            "id": "d",
+            "text": "Replace everything because the cart made a noise."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f10-q2",
+        "type": "choice",
+        "skill": "geometry",
+        "label": "Check the loading shape",
+        "prompt": "Why does the flat panel fail to fit?",
+        "evidence": [
+          "Cargo opening: 6 units wide and 6 units high.",
+          "Rigid panel: 8 units wide and 4 units high.",
+          "Only flat, straight placement or a quarter-turn is allowed."
+        ],
+        "teach": "Area measures total surface, but an opening also limits each side. A shape can have less area than an opening and still be too long in one direction.",
+        "hints": [
+          "Check each allowed orientation.",
+          "Original width is too large; turned height is too large.",
+          "Neither allowed orientation keeps both sides within 6."
+        ],
+        "explanation": "The panel is too wide as shown and too tall after a quarter-turn. Comparing total area alone misses that limit.",
+        "misconception": "Smaller area is not enough to prove that a rigid shape fits.",
+        "options": [
+          {
+            "id": "a",
+            "text": "It is too long in one direction in either allowed orientation."
+          },
+          {
+            "id": "b",
+            "text": "Its area must be larger than the opening."
+          },
+          {
+            "id": "c",
+            "text": "Turning any rectangle always makes it fit."
+          },
+          {
+            "id": "d",
+            "text": "The opening needs to be circular."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "f10-q3",
+        "type": "choice",
+        "skill": "physics",
+        "label": "Find the useful physics",
+        "prompt": "Why does a longer wrench help in this ideal comparison?",
+        "evidence": [
+          "The nut and wrench are part of a tabletop model.",
+          "Both pushes act at right angles to the handle.",
+          "The longer handle places the push farther from the nut."
+        ],
+        "teach": "A lever helps turn something by applying force at a distance from its turning point. A longer handle can make the same turning effect with less force when the push direction stays suitable.",
+        "hints": [
+          "Compare the distance from the turning point.",
+          "The longer handle increases that distance.",
+          "Less force can produce the same turning effect."
+        ],
+        "explanation": "The longer handle can produce the same turning effect with less force. This does not mean real equipment should be forced beyond its limits.",
+        "misconception": "A longer lever does not create unlimited force without consequences.",
+        "options": [
+          {
+            "id": "a",
+            "text": "It makes the nut lighter."
+          },
+          {
+            "id": "b",
+            "text": "It removes all friction inside the nut."
+          },
+          {
+            "id": "c",
+            "text": "It means push direction never matters."
+          },
+          {
+            "id": "d",
+            "text": "It puts the push farther from the turning point."
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "f10-q4",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Test one AI rule",
+        "prompt": "Which test exposes the missing condition in this AI plan?",
+        "evidence": [
+          "Goal: recommend departure only when the route is open AND no weather warning applies.",
+          "AI rule: IF route is open THEN recommend departure; ELSE recommend waiting.",
+          "Each test gives both inputs as yes or no."
+        ],
+        "teach": "An if/then rule chooses an output using an input. Test a rule with a case where a required condition fails. An AI answer can sound neat while leaving out part of the goal.",
+        "hints": [
+          "The goal has two conditions; the rule checks only one.",
+          "Try an open route with a weather warning.",
+          "The rule recommends departure even though the goal requires waiting."
+        ],
+        "explanation": "An open route plus a weather warning exposes the bug: the rule says depart, while the stated goal says wait.",
+        "misconception": "A rule that passes an easy case has not necessarily checked every requirement.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Closed route, warning applies: expect waiting."
+          },
+          {
+            "id": "b",
+            "text": "Open route, warning applies: expect waiting."
+          },
+          {
+            "id": "c",
+            "text": "Open route, no warning: expect departure."
+          },
+          {
+            "id": "d",
+            "text": "Closed route, no warning: expect waiting."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f10-q5",
+        "type": "choice",
+        "skill": "practical",
+        "label": "Check before sharing",
+        "prompt": "You want AI help with your packing list. What should you remove from this screenshot first?",
+        "evidence": [
+          "The screenshot shows the items you plan to pack.",
+          "It also shows your home address and door-entry code.",
+          "The AI only needs the items and the trip conditions."
+        ],
+        "teach": "Share only the information a tool needs for the job. Remove private details before uploading. A helpful app still does not need your address or door code to check a packing list.",
+        "hints": [
+          "Which details do not help with packing?",
+          "The items and weather matter. The door code does not.",
+          "Remove the home address and door code before sharing."
+        ],
+        "explanation": "Remove the address and door code. The packing items and trip conditions give the AI what it needs without those private details.",
+        "misconception": "A tool does not need every detail you happen to have on screen.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Remove only the title."
+          },
+          {
+            "id": "b",
+            "text": "Remove the raincoat from the list."
+          },
+          {
+            "id": "c",
+            "text": "Remove the home address and door-entry code."
+          },
+          {
+            "id": "d",
+            "text": "Nothing; more information is always better."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f10-q6",
+        "type": "reflect",
+        "skill": "reasoning",
+        "label": "Your final crew note",
+        "prompt": "Write a short crew note: what needs checking, who should know, and what result would let the plan continue?",
+        "evidence": [
+          "The cart has a new wheel click; its cause is unknown.",
+          "The planned route is open.",
+          "The latest official weather-warning status has not been checked."
+        ],
+        "teach": "A useful crew note connects a symptom, missing information, and a decision. You can choose which check comes first, but do not silently turn unknowns into permission.",
+        "hints": [
+          "Include the cart symptom and the missing weather check.",
+          "Name the organizer or adult who needs the update.",
+          "State what checks or replacements you need before continuing."
+        ],
+        "explanation": "Different priorities can work. A strong note keeps the cart fault and weather unknown visible, assigns a sensible next step, and gives a condition for continuing.",
+        "misconception": "An open route alone does not settle equipment readiness or weather conditions.",
+        "exemplar": "Tell the organizer about the wheel click and get a checked cart or inspection. Check the official warning status before confirming the outing with the adult.",
+        "rubric": [
+          "Reports both the observed equipment issue and the missing weather information.",
+          "Names a responsible contact and defensible conditions for continuing or changing the plan."
+        ]
+      }
+    ]
+  }
+]

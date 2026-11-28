@@ -1,0 +1,911 @@
+[
+  {
+    "term": "force",
+    "category": "Physics",
+    "definition": "A push or pull on an object, measured in newtons (N). The combined forces can change its speed or direction, or deform it. A force is not the same thing as energy.",
+    "example": "When you push a shopping cart, your hands apply a force. Whether it speeds up depends on all the forces acting on it.",
+    "related": [
+      "mass",
+      "acceleration",
+      "friction",
+      "energy"
+    ]
+  },
+  {
+    "term": "mass",
+    "category": "Physics",
+    "definition": "A measure of an object's resistance to changes in motion, measured in kilograms (kg). Mass stays the same when you move an object from Earth to the Moon, even though its weight changes.",
+    "example": "A backpack has the same mass on Earth and on the Moon. It is easier to lift on the Moon because gravity pulls on it less strongly.",
+    "related": [
+      "weight",
+      "inertia",
+      "gravity"
+    ]
+  },
+  {
+    "term": "weight",
+    "category": "Physics",
+    "definition": "The force of gravity on an object, measured in newtons (N). Weight equals mass multiplied by the local gravitational acceleration. It is a force, not a mass.",
+    "example": "Near Earth's surface, a 5 kg backpack has a weight of about 49 N, using a gravitational acceleration of 9.8 meters per second squared.",
+    "related": [
+      "mass",
+      "gravity",
+      "force",
+      "acceleration"
+    ]
+  },
+  {
+    "term": "gravity",
+    "category": "Physics",
+    "definition": "The attraction between objects with mass. Earth's gravity pulls nearby objects toward its center. Gravity still acts on an object when it is resting on the ground.",
+    "example": "A dropped ball falls because Earth pulls it down. A ball resting on a table also feels gravity, but the table pushes up on it.",
+    "related": [
+      "mass",
+      "weight",
+      "force"
+    ]
+  },
+  {
+    "term": "friction",
+    "category": "Physics",
+    "definition": "A contact force that opposes sliding, or the tendency to slide, between surfaces. Sliding friction acts against the relative sliding motion. Friction can also provide grip rather than simply slow things down.",
+    "example": "A box sliding across a floor is slowed by friction. Your shoes also use friction to grip the ground when you walk.",
+    "related": [
+      "force",
+      "fair test",
+      "energy"
+    ]
+  },
+  {
+    "term": "energy",
+    "category": "Physics",
+    "definition": "A quantity that can be stored and transferred when changes happen, measured in joules (J). It can be transferred by forces, heating or electrical processes. Energy is conserved overall, not used up or turned into force.",
+    "example": "A moving bike has energy associated with its motion. Braking transfers some of that energy into heating the brakes, tires and surroundings.",
+    "related": [
+      "work",
+      "power",
+      "force"
+    ]
+  },
+  {
+    "term": "work",
+    "category": "Physics",
+    "definition": "Energy transferred by a force as its point of application moves. For a constant force along the movement, work equals force multiplied by distance, measured in joules (J). A push with no movement transfers no energy by this kind of work.",
+    "example": "A steady 10 N force acting along a cart's 2 m movement does 20 J of work on it.",
+    "related": [
+      "energy",
+      "force",
+      "power"
+    ]
+  },
+  {
+    "term": "power",
+    "category": "Physics",
+    "definition": "How quickly energy is transferred, or work is done. Power equals energy transferred divided by time, measured in watts (W). One watt means one joule per second.",
+    "example": "A device transferring 60 J in 3 seconds has an average power of 20 W. Higher power does not necessarily mean more total energy: time matters too.",
+    "related": [
+      "energy",
+      "work",
+      "unit"
+    ]
+  },
+  {
+    "term": "pressure",
+    "category": "Physics",
+    "definition": "Force pushing perpendicular to a surface per unit of area. Average pressure equals that force divided by the area it acts over. Its unit is the pascal (Pa), or one newton per square meter.",
+    "example": "A 100 N force spread evenly over 2 square meters produces 50 Pa. Snowshoes spread your weight over a larger area, reducing pressure on the snow.",
+    "related": [
+      "force",
+      "area",
+      "weight",
+      "unit"
+    ]
+  },
+  {
+    "term": "speed",
+    "category": "Physics",
+    "definition": "How quickly distance is covered. Average speed equals total distance traveled divided by elapsed time. Speed tells you how fast, but not which direction.",
+    "example": "A game character traveling 60 meters in 3 seconds has an average speed of 20 meters per second.",
+    "related": [
+      "acceleration",
+      "unit",
+      "momentum"
+    ]
+  },
+  {
+    "term": "acceleration",
+    "category": "Physics",
+    "definition": "How quickly velocity changes. Velocity includes speed and direction, so speeding up, slowing down and turning can all involve acceleration. It is measured in meters per second squared (m/s²).",
+    "example": "A car moving straight ahead increases its speed from 2 m/s to 8 m/s in 3 seconds. Its average acceleration along the road is 2 m/s².",
+    "related": [
+      "velocity",
+      "speed",
+      "force",
+      "mass"
+    ]
+  },
+  {
+    "term": "inertia",
+    "category": "Physics",
+    "definition": "An object's resistance to a change in its motion. More mass means more inertia. Inertia is not an extra force: without a net force, an object stays at rest or keeps moving at constant speed in a straight line.",
+    "example": "When a bus brakes, your body tends to keep moving forward until the seat belt or another contact force slows you down.",
+    "related": [
+      "mass",
+      "force",
+      "acceleration",
+      "net force"
+    ]
+  },
+  {
+    "term": "torque",
+    "category": "Physics",
+    "definition": "The turning effect of a force about a pivot or axis. Its size equals the force multiplied by the perpendicular distance from the pivot to the force's line of action. Torque is measured in newton meters (N m), not joules.",
+    "example": "Pushing perpendicular to a wrench with 10 N at 0.3 m from the bolt gives 3 N m of torque. The same force nearer the bolt gives less torque.",
+    "related": [
+      "force",
+      "rotation",
+      "work"
+    ]
+  },
+  {
+    "term": "momentum",
+    "category": "Physics",
+    "definition": "Mass multiplied by velocity: a quantity describing motion that includes direction. It is measured in kilogram meters per second (kg m/s). A net force changes momentum; momentum and energy are different quantities.",
+    "example": "A 2 kg toy cart moving east at 3 m/s has momentum of 6 kg m/s east.",
+    "related": [
+      "mass",
+      "velocity",
+      "force",
+      "energy"
+    ]
+  },
+  {
+    "term": "current",
+    "category": "Physics",
+    "definition": "The rate at which electric charge passes a point, measured in amperes (A). Current is a flow of charge, not a flow of voltage. In a simple single-loop circuit, the same current passes through every component.",
+    "example": "In a working battery-and-lamp loop, charge passes through the lamp and the battery. The lamp transfers energy; it does not use up the current.",
+    "related": [
+      "voltage",
+      "circuit",
+      "resistance"
+    ]
+  },
+  {
+    "term": "voltage",
+    "category": "Physics",
+    "definition": "The difference in electrical energy per unit of charge between two points, measured in volts (V). Voltage is measured across two points; current passes through a component. A voltage can exist even when no current flows.",
+    "example": "A battery can have voltage across its terminals while the switch is open. Closing a suitable conducting loop allows current to flow.",
+    "related": [
+      "current",
+      "energy",
+      "circuit",
+      "resistance"
+    ]
+  },
+  {
+    "term": "circuit",
+    "category": "Physics",
+    "definition": "An arrangement of electrical components and connections. A simple battery circuit needs a complete conducting path for a sustained current. A complete path alone does not prove every component works.",
+    "example": "A battery, wires, switch and lamp can form a loop. If the lamp is dark, an open switch is one possible cause, but a discharged battery or failed lamp is another.",
+    "related": [
+      "current",
+      "voltage",
+      "conductor",
+      "evidence"
+    ]
+  },
+  {
+    "term": "resistance",
+    "category": "Physics",
+    "definition": "How much a component opposes electric current for a given voltage, measured in ohms (Ω). At a particular operating point, resistance equals voltage divided by current. Some components change resistance as they heat up.",
+    "example": "A component with 12 V across it and 4 A through it has a resistance of 3 Ω at that operating point.",
+    "related": [
+      "current",
+      "voltage",
+      "circuit"
+    ]
+  },
+  {
+    "term": "conductor",
+    "category": "Physics",
+    "definition": "A material through which electric charge can move relatively easily. A conductor can provide part of a circuit's path, but current still depends on the whole circuit and its voltage source.",
+    "example": "The copper inside a wire is a conductor. The plastic coating is an insulator that helps prevent unwanted electrical contact.",
+    "related": [
+      "circuit",
+      "current",
+      "resistance",
+      "insulator"
+    ]
+  },
+  {
+    "term": "equation",
+    "category": "Algebra",
+    "definition": "A statement that two expressions have equal values, written with an equals sign. Solving an equation means finding values that make the statement true.",
+    "example": "In 7 + x = 19, x = 12 makes both sides equal. Substituting it gives 7 + 12 = 19.",
+    "related": [
+      "variable",
+      "inverse operation",
+      "substitution"
+    ]
+  },
+  {
+    "term": "variable",
+    "category": "Algebra",
+    "definition": "A symbol that represents a number. Depending on the problem, it can stand for an unknown value or for a quantity that can change. It is not a label for an object.",
+    "example": "In 7 + x = 19, x represents the number of bars added, not a snack bar itself.",
+    "related": [
+      "equation",
+      "substitution"
+    ]
+  },
+  {
+    "term": "inverse operation",
+    "category": "Algebra",
+    "definition": "An operation that undoes another operation. Addition and subtraction undo each other; multiplication and division by a nonzero number undo each other. Doing the same valid operation to both sides keeps an equation balanced.",
+    "example": "To solve 7 + x = 19, subtract 7 from both sides. This undoes adding 7 and leaves x = 12.",
+    "related": [
+      "equation",
+      "variable",
+      "substitution"
+    ]
+  },
+  {
+    "term": "substitution",
+    "category": "Algebra",
+    "definition": "Replacing a variable with a chosen value, then calculating. It helps you use a formula or check whether a proposed answer makes an equation true.",
+    "example": "Check x = 12 in 7 + x = 19 by replacing x with 12. The result, 7 + 12 = 19, is true.",
+    "related": [
+      "variable",
+      "equation",
+      "evidence"
+    ]
+  },
+  {
+    "term": "area",
+    "category": "Geometry",
+    "definition": "The amount of flat surface inside a boundary, measured in square units. A rectangle's area is its length multiplied by its width. Area alone does not tell you whether one shape fits inside another.",
+    "example": "A rectangular mat 4 m long and 3 m wide has an area of 12 square meters.",
+    "related": [
+      "perimeter",
+      "volume",
+      "dimensions",
+      "pressure"
+    ]
+  },
+  {
+    "term": "perimeter",
+    "category": "Geometry",
+    "definition": "The total distance around a flat shape's boundary. Add the lengths of its edges. Perimeter uses length units, not square units.",
+    "example": "A 4 m by 3 m rectangular garden has a perimeter of 14 m. That is the distance a fence would follow around its edge.",
+    "related": [
+      "area",
+      "dimensions",
+      "unit"
+    ]
+  },
+  {
+    "term": "volume",
+    "category": "Geometry",
+    "definition": "The amount of three-dimensional space an object occupies or a container encloses, measured in cubic units. For a rectangular box, multiply length, width and height.",
+    "example": "A rectangular game room 4 m long, 3 m wide and 2 m high has a volume of 24 cubic meters.",
+    "related": [
+      "area",
+      "dimensions",
+      "unit"
+    ]
+  },
+  {
+    "term": "rotation",
+    "category": "Geometry",
+    "definition": "A turn about a fixed point or axis. Rotating a rigid shape changes its orientation, not its actual size or shape. A quarter-turn swaps the horizontal and vertical spans of a rectangle.",
+    "example": "Turn a rectangular map sideways to try fitting it into a bag. You must still check both its new horizontal span and its new vertical span against the opening.",
+    "related": [
+      "angle",
+      "dimensions",
+      "torque"
+    ]
+  },
+  {
+    "term": "scale",
+    "category": "Geometry",
+    "definition": "The relationship between corresponding lengths in a drawing or model and the real object. A scale of 1:100 means each drawing length represents a real length 100 times as large, using the same units.",
+    "example": "At a map scale of 1:100, a 5 cm path on the drawing represents 500 cm in real life. That length factor does not apply directly to area or volume.",
+    "related": [
+      "dimensions",
+      "area",
+      "volume",
+      "unit"
+    ]
+  },
+  {
+    "term": "angle",
+    "category": "Geometry",
+    "definition": "A measure of the turn between two directions that meet at a point. Degrees are one unit for angles. A right angle is a quarter of a full turn.",
+    "example": "A square corner is a right angle. Turning a rectangle through a right angle makes its long side point in a new direction.",
+    "related": [
+      "rotation",
+      "unit"
+    ]
+  },
+  {
+    "term": "dimensions",
+    "category": "Geometry",
+    "definition": "Measurements describing an object's size in different directions, such as width, length and height. To check a fit, compare every relevant dimension in the intended orientation.",
+    "example": "A mat can have less area than a shelf but still be too wide. Turning it might help, but both side lengths must fit at the same time.",
+    "related": [
+      "rotation",
+      "area",
+      "volume",
+      "scale"
+    ]
+  },
+  {
+    "term": "evidence",
+    "category": "Reasoning",
+    "definition": "Information that helps support or challenge a claim, such as observations, measurements or test results. Evidence can narrow the possibilities without proving a single explanation.",
+    "example": "A later supply count is lower than an earlier count. That supports a change in the recorded amount, not a claim about who took something.",
+    "related": [
+      "observation",
+      "assumption",
+      "hypothesis",
+      "fair test"
+    ]
+  },
+  {
+    "term": "assumption",
+    "category": "Reasoning",
+    "definition": "Something you treat as true while reasoning, even though it has not been established in the problem. Assumptions can be useful if you state them and check whether they are reasonable.",
+    "example": "Saying a dark lamp must have a discharged battery assumes the lamp, switch and wires are all working. Those parts need checking too.",
+    "related": [
+      "evidence",
+      "hypothesis",
+      "circuit"
+    ]
+  },
+  {
+    "term": "hypothesis",
+    "category": "Reasoning",
+    "definition": "A proposed explanation that can be tested against evidence. A useful hypothesis leads to predictions you could check. Evidence may support it without ruling out every alternative.",
+    "example": "You suggest that a rougher surface makes a sliding block stop sooner. You can compare surfaces while keeping the block and starting method the same.",
+    "related": [
+      "evidence",
+      "fair test",
+      "assumption"
+    ]
+  },
+  {
+    "term": "fair test",
+    "category": "Reasoning",
+    "definition": "A comparison designed to find out how one chosen factor affects a measured result. Keep other relevant conditions as similar as possible, repeat trials, and record what actually happens.",
+    "example": "To compare sliding surfaces, use the same block, load and release method on each surface. Changing the block as well would make the result harder to explain.",
+    "related": [
+      "hypothesis",
+      "evidence",
+      "friction",
+      "observation"
+    ]
+  },
+  {
+    "term": "observation",
+    "category": "Reasoning",
+    "definition": "Something noticed or measured, rather than an explanation of why it happened. Observations can be mistaken or incomplete, so careful records and repeated checks matter.",
+    "example": "The floor is wet is an observation. Someone spilled a drink is one possible explanation, not something the wet floor proves by itself.",
+    "related": [
+      "evidence",
+      "hypothesis",
+      "assumption"
+    ]
+  },
+  {
+    "term": "unit",
+    "category": "Everyday maths",
+    "definition": "An agreed amount used to express a measurement, such as a meter, second or kilogram. A measurement needs both a number and a suitable unit. Convert to compatible units before comparing or combining measurements.",
+    "example": "A path length written as 12 m tells you more than 12 alone. Metres describe length; square meters describe area.",
+    "related": [
+      "speed",
+      "area",
+      "volume",
+      "estimate"
+    ]
+  },
+  {
+    "term": "estimate",
+    "category": "Everyday maths",
+    "definition": "An approximate value based on sensible rounding, measurement or known information. An estimate helps check whether an exact answer is plausible, but should not be presented as exact.",
+    "example": "To estimate 19.8 × 5.1, use 20 × 5 to get about 100. The exact result is 100.98, so the estimate is a useful size check.",
+    "related": [
+      "unit",
+      "assumption",
+      "evidence"
+    ]
+  },
+  {
+    "term": "velocity",
+    "category": "Physics",
+    "definition": "How fast something moves and in which direction. Unlike speed alone, velocity changes when direction changes, even if the speed stays the same.",
+    "example": "Two cars traveling at the same speed in opposite directions have different velocities.",
+    "related": [
+      "speed",
+      "acceleration",
+      "momentum"
+    ]
+  },
+  {
+    "term": "net force",
+    "category": "Physics",
+    "definition": "The combined effect of all the forces acting on an object, with their directions taken into account. A nonzero net force changes the object’s velocity.",
+    "example": "Equal pushes in opposite directions cancel. A moving cart can keep a constant velocity when the forces on it balance.",
+    "related": [
+      "force",
+      "velocity",
+      "inertia"
+    ]
+  },
+  {
+    "term": "insulator",
+    "category": "Physics",
+    "definition": "A material that strongly resists the movement of electric charge. Insulation helps keep current on the intended path, but damaged insulation or excessive voltage can defeat that protection.",
+    "example": "Plastic around a copper wire keeps the conducting metal from making unwanted contact. Do not test insulation by touching a real electrical circuit.",
+    "related": [
+      "conductor",
+      "current",
+      "voltage"
+    ]
+  },
+  {
+    "term": "perpendicular",
+    "category": "Geometry",
+    "definition": "Meeting at a right angle: 90 degrees, like the adjacent edges of a square.",
+    "example": "A wall standing straight up from a level floor is perpendicular to the floor.",
+    "related": [
+      "angle",
+      "torque",
+      "pressure"
+    ]
+  },
+  {
+    "term": "situational awareness",
+    "category": "Field skills",
+    "definition": "Noticing what is happening around you and what it could mean for your next decision.",
+    "example": "You notice that a shop's usual exit is blocked, so you find another clear way out before you need it.",
+    "related": [
+      "observation",
+      "inference",
+      "context"
+    ]
+  },
+  {
+    "term": "inference",
+    "category": "Reasoning",
+    "definition": "A possible conclusion you draw from clues. It goes beyond what you directly saw, so it can turn out to be wrong.",
+    "example": "Someone keeps checking the clock. You think they may be in a hurry, but you do not yet know why.",
+    "related": [
+      "evidence",
+      "hypothesis",
+      "context"
+    ]
+  },
+  {
+    "term": "hunch",
+    "category": "Reasoning",
+    "definition": "An early feeling that something may be important, before you can fully explain it. It can prompt a check or a small precaution, not a claim of certainty.",
+    "example": "A pickup message feels unusual. You call your parent on their saved number before acting on it.",
+    "related": [
+      "inference",
+      "verification",
+      "precaution"
+    ]
+  },
+  {
+    "term": "baseline",
+    "category": "Reasoning",
+    "definition": "What is usual in a particular situation. A change from that pattern may be worth noticing, but it does not explain itself.",
+    "example": "A usually talkative friend becomes quiet. You check how they are doing instead of deciding they are hiding something.",
+    "related": [
+      "context",
+      "observation",
+      "inference"
+    ]
+  },
+  {
+    "term": "context",
+    "category": "Reasoning",
+    "definition": "The surrounding facts that help you understand a clue or event.",
+    "example": "Shaking hands could mean nerves, cold weather, or a health problem. The situation matters.",
+    "related": [
+      "baseline",
+      "inference",
+      "evidence"
+    ]
+  },
+  {
+    "term": "verification",
+    "category": "Reasoning",
+    "definition": "Checking whether a claim matches a dependable source or a useful test.",
+    "example": "You confirm a changed pickup plan by calling your parent, not by replying to an unknown number.",
+    "related": [
+      "evidence",
+      "source",
+      "assumption"
+    ]
+  },
+  {
+    "term": "source",
+    "category": "Reasoning",
+    "definition": "Where a piece of information came from. Knowing the source helps you decide how much to trust it.",
+    "example": "A current road-closure notice gives you more to work with than a screenshot with no date or location.",
+    "related": [
+      "verification",
+      "evidence",
+      "rumor"
+    ]
+  },
+  {
+    "term": "rumor",
+    "category": "Reasoning",
+    "definition": "A claim being passed around without a clear check that it is true.",
+    "example": "A group chat says a bridge is closed, but nobody can say where the message came from.",
+    "related": [
+      "source",
+      "verification"
+    ]
+  },
+  {
+    "term": "precaution",
+    "category": "Field skills",
+    "definition": "A step that reduces possible harm before you know whether there is a problem.",
+    "example": "You move away from a heated argument. You do not have to prove that a fight will happen first.",
+    "related": [
+      "hunch",
+      "situational awareness"
+    ]
+  },
+  {
+    "term": "elicitation",
+    "category": "Privacy",
+    "definition": "Getting information through conversation without making the real purpose obvious.",
+    "example": "Someone guesses when your family is away, hoping you will correct them with the exact schedule. You can leave the guess uncorrected.",
+    "related": [
+      "social engineering",
+      "privacy",
+      "verification"
+    ]
+  },
+  {
+    "term": "social engineering",
+    "category": "Privacy",
+    "definition": "Using trust, pressure, or a convincing story to get someone to reveal information or do something.",
+    "example": "A message says your account will close unless you share a code right now. You check through the real app instead.",
+    "related": [
+      "elicitation",
+      "verification",
+      "privacy"
+    ]
+  },
+  {
+    "term": "privacy",
+    "category": "Privacy",
+    "definition": "Keeping control of personal information and deciding who needs it.",
+    "example": "You share your live location with a parent, not with everyone in a public game chat.",
+    "related": [
+      "elicitation",
+      "social engineering"
+    ]
+  },
+  {
+    "term": "low profile",
+    "category": "Field skills",
+    "definition": "Avoiding unnecessary attention. It is a choice about the situation, not a guarantee that nobody will notice you.",
+    "example": "You keep an expensive device put away in a crowded place instead of leaving it on a table.",
+    "related": [
+      "privacy",
+      "situational awareness"
+    ]
+  },
+  {
+    "term": "landmark",
+    "category": "Navigation",
+    "definition": "An easy-to-recognize feature that helps you work out where you are.",
+    "example": "A trail sign or a footbridge can help you match your surroundings to a map.",
+    "related": [
+      "map scale",
+      "cardinal directions"
+    ]
+  },
+  {
+    "term": "cardinal directions",
+    "category": "Navigation",
+    "definition": "The four main directions: north, east, south, and west.",
+    "example": "On a north-up map, east is to the right. Check the map's north arrow before using that rule.",
+    "related": [
+      "bearing",
+      "landmark"
+    ]
+  },
+  {
+    "term": "bearing",
+    "category": "Navigation",
+    "definition": "A direction measured clockwise from north, usually in degrees.",
+    "example": "East is a bearing of 90 degrees. A compass helps you follow a direction, but you still need a safe route.",
+    "related": [
+      "cardinal directions",
+      "angle"
+    ]
+  },
+  {
+    "term": "map scale",
+    "category": "Navigation",
+    "definition": "The link between a distance on a map and the distance on the ground.",
+    "example": "A map key might say each grid square stands for 100 meters. Use that key rather than guessing from the screen size.",
+    "related": [
+      "scale",
+      "unit",
+      "landmark"
+    ]
+  },
+  {
+    "term": "contour line",
+    "category": "Navigation",
+    "definition": "A line on a map joining places at the same height above sea level.",
+    "example": "Closely spaced contour lines show a steeper slope than widely spaced lines on the same map.",
+    "related": [
+      "map scale",
+      "slope"
+    ]
+  },
+  {
+    "term": "slope",
+    "category": "Geometry",
+    "definition": "How steep a surface or line is. A steeper route gains or loses more height over the same horizontal distance.",
+    "example": "A gently rising path may be easier to walk than a steep shortcut.",
+    "related": [
+      "contour line",
+      "angle"
+    ]
+  },
+  {
+    "term": "fallback plan",
+    "category": "Field skills",
+    "definition": "A plan agreed in advance for when the first plan cannot work.",
+    "example": "Your family agrees where to meet and whom to contact if phones stop working.",
+    "related": [
+      "check-in",
+      "verification"
+    ]
+  },
+  {
+    "term": "check-in",
+    "category": "Communication",
+    "definition": "A short message that tells an agreed person where you are and how things are going.",
+    "example": "You tell your parent you are waiting inside the library and will stay there until they arrive.",
+    "related": [
+      "fallback plan",
+      "landmark"
+    ]
+  },
+  {
+    "term": "phonetic alphabet",
+    "category": "Communication",
+    "definition": "A set of words used to make letters easier to hear clearly.",
+    "example": "Saying 'Bravo' for B helps distinguish it from D over a noisy connection.",
+    "related": [
+      "check-in",
+      "code"
+    ]
+  },
+  {
+    "term": "code",
+    "category": "Communication",
+    "definition": "An agreed way to represent information using other symbols, words, or signals. A simple code is not automatically secret.",
+    "example": "A tapping grid can represent letters. Anyone who knows the grid can read the message.",
+    "related": [
+      "encryption",
+      "input",
+      "output"
+    ]
+  },
+  {
+    "term": "encryption",
+    "category": "Privacy",
+    "definition": "Scrambling information using a key so someone without the key cannot easily read it. Real security depends on the whole system.",
+    "example": "A secure messaging app uses encryption. Replacing letters with numbers in a puzzle is not a substitute for it.",
+    "related": [
+      "code",
+      "privacy"
+    ]
+  },
+  {
+    "term": "fieldcraft",
+    "category": "Field skills",
+    "definition": "Practical skills for looking after yourself and your equipment outdoors.",
+    "example": "You check your route, weather, clothing, water, and gear before leaving.",
+    "related": [
+      "landmark",
+      "fallback plan",
+      "insulation"
+    ]
+  },
+  {
+    "term": "insulation",
+    "category": "Physics",
+    "definition": "Material that slows the transfer of heat. It helps keep warmth in or out; it does not create heat by itself.",
+    "example": "A jacket traps air and slows heat loss. Keeping it dry helps it do its job.",
+    "related": [
+      "energy",
+      "fieldcraft"
+    ]
+  },
+  {
+    "term": "input",
+    "category": "Coding and AI",
+    "definition": "Information you give a program or an AI to work with.",
+    "example": "A route planner needs your start, destination, and any roads to avoid.",
+    "related": [
+      "output",
+      "condition",
+      "test case"
+    ]
+  },
+  {
+    "term": "output",
+    "category": "Coding and AI",
+    "definition": "The result a program or an AI gives back.",
+    "example": "The suggested route is an output. You still need to check whether it fits your requirements.",
+    "related": [
+      "input",
+      "test case"
+    ]
+  },
+  {
+    "term": "condition",
+    "category": "Coding and AI",
+    "definition": "A check that can be true or false. An if/then instruction uses it to choose what happens next.",
+    "example": "'If the road is closed, leave it out of the route.' A road that is not known to be closed is not automatically safe.",
+    "related": [
+      "input",
+      "pseudocode",
+      "assumption"
+    ]
+  },
+  {
+    "term": "pseudocode",
+    "category": "Coding and AI",
+    "definition": "Plain-language steps that show how a program should work, without needing a particular coding language.",
+    "example": "'If the battery is low, show a warning.' You can check that idea before writing any code.",
+    "related": [
+      "condition",
+      "test case"
+    ]
+  },
+  {
+    "term": "test case",
+    "category": "Coding and AI",
+    "definition": "A specific example used to check whether a program or plan works as expected.",
+    "example": "You give a route planner a closed road and check that it does not send you along it.",
+    "related": [
+      "input",
+      "output",
+      "bug report"
+    ]
+  },
+  {
+    "term": "bug report",
+    "category": "Coding and AI",
+    "definition": "A clear description of a software problem: what you did, what you expected, and what happened instead.",
+    "example": "'I marked the bridge closed. I expected a detour. The app still chose the bridge.'",
+    "related": [
+      "test case",
+      "output"
+    ]
+  },
+  {
+    "term": "Spatial reasoning",
+    "category": "Spatial thinking",
+    "definition": "Keeping track of shapes, positions, and how objects fit together.",
+    "example": "Imagine turning a suitcase to fit it through a doorway.",
+    "related": [
+      "Mental rotation",
+      "Axis"
+    ]
+  },
+  {
+    "term": "Mental rotation",
+    "category": "Spatial thinking",
+    "definition": "Imagining how an object would look after turning it without changing its shape.",
+    "example": "Picture the back of a game piece after a quarter-turn.",
+    "related": [
+      "Spatial reasoning",
+      "Axis"
+    ]
+  },
+  {
+    "term": "Cross-section",
+    "category": "Spatial thinking",
+    "definition": "The flat surface exposed when a solid object is sliced along a plane.",
+    "example": "A straight cut across a round cucumber exposes a roughly circular face.",
+    "related": [
+      "Plane",
+      "Spatial reasoning"
+    ]
+  },
+  {
+    "term": "Axis",
+    "category": "Spatial thinking",
+    "definition": "A reference line around which something turns or along which a position is measured.",
+    "example": "A wheel turns around the line through its axle.",
+    "related": [
+      "Mental rotation",
+      "Spatial reasoning"
+    ]
+  },
+  {
+    "term": "Plane",
+    "category": "Spatial thinking",
+    "definition": "A flat surface extending in two directions.",
+    "example": "Imagine an infinitely thin sheet marking exactly where you would cut a block.",
+    "related": [
+      "Cross-section",
+      "Axis"
+    ]
+  },
+  {
+    "term": "Deduction",
+    "category": "Detective reasoning",
+    "definition": "Working out what must follow if the starting facts and rules are true.",
+    "example": "Only the red and blue boxes exist. The key is not in red, so it must be in blue.",
+    "related": [
+      "Abduction",
+      "evidence"
+    ]
+  },
+  {
+    "term": "Abduction",
+    "category": "Detective reasoning",
+    "definition": "Choosing the explanation that currently fits the clues best, while leaving room to be wrong.",
+    "example": "A wet seat beneath an open window suggests rain came in. A spill is another possibility to check.",
+    "related": [
+      "Deduction",
+      "hypothesis"
+    ]
+  },
+  {
+    "term": "Contradiction",
+    "category": "Detective reasoning",
+    "definition": "Two claims that cannot both be true under the same conditions.",
+    "example": "A checked clock shows the room was empty at noon, but a report says someone was inside at that exact time.",
+    "related": [
+      "evidence",
+      "Deduction"
+    ]
+  },
+  {
+    "term": "Disconfirming evidence",
+    "category": "Detective reasoning",
+    "definition": "A clue that goes against a possible explanation.",
+    "example": "You think rain wet the notebook, but a photo shows it was already wet before the rain began.",
+    "related": [
+      "hypothesis",
+      "evidence"
+    ]
+  },
+  {
+    "term": "Corroboration",
+    "category": "Detective reasoning",
+    "definition": "Support for a claim from a separate source, rather than another retelling of the same story.",
+    "example": "A receipt and an independently recorded entry time agree about a visit.",
+    "related": [
+      "evidence",
+      "hypothesis"
+    ]
+  },
+  {
+    "term": "Leading question",
+    "category": "Detective reasoning",
+    "definition": "A question worded to push someone toward a particular answer.",
+    "example": "Ask “What did you notice?” rather than “You saw the red bike, right?”",
+    "related": [
+      "evidence",
+      "observation"
+    ]
+  }
+]

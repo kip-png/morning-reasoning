@@ -1,0 +1,1237 @@
+[
+  {
+    "id": "f01",
+    "title": "The Route Home Changed",
+    "theme": "Navigation",
+    "subtitle": "Read the map, check the update, reach the right place.",
+    "briefing": "You leave the library after a town event. The old pickup route is blocked. Your family has confirmed a new meeting place. Use a simple map and today's notice to choose a route. There is no race. Take hints whenever you want.",
+    "concept": "Use current information, a clear destination, and a checked route together.",
+    "takeaway": "A route needs more than an open line on a map. Check the destination, current conditions, and how to contact your family.",
+    "sources": [
+      {
+        "title": "Ready.gov: Make a Plan",
+        "url": "https://www.ready.gov/plan"
+      }
+    ],
+    "questions": [
+      {
+        "id": "f01-q1",
+        "type": "choice",
+        "skill": "navigation",
+        "label": "Find north",
+        "prompt": "On this map, which direction takes you from the Library to the Garden?",
+        "evidence": [
+          "North is at the top of the map.",
+          "The Garden is directly above the Library."
+        ],
+        "map": {
+          "northUp": true,
+          "nodes": [
+            {
+              "id": "start",
+              "label": "Library",
+              "x": 1,
+              "y": 3
+            },
+            {
+              "id": "gate",
+              "label": "Old gate",
+              "x": 3,
+              "y": 3
+            },
+            {
+              "id": "hall",
+              "label": "Town Hall",
+              "x": 5,
+              "y": 3
+            },
+            {
+              "id": "garden",
+              "label": "Garden",
+              "x": 1,
+              "y": 1
+            },
+            {
+              "id": "east",
+              "label": "East path",
+              "x": 5,
+              "y": 1
+            }
+          ],
+          "edges": [
+            {
+              "from": "start",
+              "to": "gate",
+              "label": "Old route: closed",
+              "closed": true
+            },
+            {
+              "from": "gate",
+              "to": "hall",
+              "label": "Gate to hall",
+              "closed": false
+            },
+            {
+              "from": "start",
+              "to": "garden",
+              "label": "2 squares / 200 m",
+              "closed": false
+            },
+            {
+              "from": "garden",
+              "to": "east",
+              "label": "4 squares / 400 m",
+              "closed": false
+            },
+            {
+              "from": "east",
+              "to": "hall",
+              "label": "2 squares / 200 m",
+              "closed": false
+            }
+          ]
+        },
+        "teach": "On a north-up map, north is up, east is right, south is down, and west is left. These are map directions, not directions based on where you face.",
+        "hints": [
+          "Find the Library first.",
+          "Trace the line straight up to the Garden.",
+          "The top of this map is north."
+        ],
+        "explanation": "The Garden is directly north of the Library. Turning your laptop would not change the named direction on the map.",
+        "misconception": "Your own left and right are not fixed compass directions.",
+        "options": [
+          {
+            "id": "a",
+            "text": "East"
+          },
+          {
+            "id": "b",
+            "text": "North"
+          },
+          {
+            "id": "c",
+            "text": "West"
+          },
+          {
+            "id": "d",
+            "text": "South"
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f01-q2",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Check the update",
+        "prompt": "Which route matches today's notice and your family's confirmed meeting place?",
+        "evidence": [
+          "Today's event notice: the Library to Old gate path is closed.",
+          "Event staff checked the Garden and East path route: open and safe to walk today.",
+          "Your parent confirmed Town Hall pickup using their usual phone number."
+        ],
+        "map": {
+          "northUp": true,
+          "nodes": [
+            {
+              "id": "start",
+              "label": "Library",
+              "x": 1,
+              "y": 3
+            },
+            {
+              "id": "gate",
+              "label": "Old gate",
+              "x": 3,
+              "y": 3
+            },
+            {
+              "id": "hall",
+              "label": "Town Hall",
+              "x": 5,
+              "y": 3
+            },
+            {
+              "id": "garden",
+              "label": "Garden",
+              "x": 1,
+              "y": 1
+            },
+            {
+              "id": "east",
+              "label": "East path",
+              "x": 5,
+              "y": 1
+            }
+          ],
+          "edges": [
+            {
+              "from": "start",
+              "to": "gate",
+              "label": "Old route: closed",
+              "closed": true
+            },
+            {
+              "from": "gate",
+              "to": "hall",
+              "label": "Gate to hall",
+              "closed": false
+            },
+            {
+              "from": "start",
+              "to": "garden",
+              "label": "2 squares / 200 m",
+              "closed": false
+            },
+            {
+              "from": "garden",
+              "to": "east",
+              "label": "4 squares / 400 m",
+              "closed": false
+            },
+            {
+              "from": "east",
+              "to": "hall",
+              "label": "2 squares / 200 m",
+              "closed": false
+            }
+          ]
+        },
+        "teach": "Check both where you are going and how you will get there. An old route may still appear on a map after it closes. Use current, reliable updates.",
+        "hints": [
+          "Rule out any route using the closed path.",
+          "Your confirmed destination is Town Hall, not the Garden.",
+          "The checked route goes through the Garden and East path to Town Hall."
+        ],
+        "explanation": "Library, Garden, East path, Town Hall uses the route staff checked and ends at the confirmed pickup place. The Garden is only a stop along the way.",
+        "misconception": "A familiar route is not automatically usable today.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Library, Old gate, Town Hall"
+          },
+          {
+            "id": "b",
+            "text": "Library, Garden, then stop for pickup"
+          },
+          {
+            "id": "c",
+            "text": "Library, Garden, East path, Town Hall"
+          },
+          {
+            "id": "d",
+            "text": "Library, Old gate, then wait at the gate"
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f01-q3",
+        "type": "number",
+        "skill": "navigation",
+        "label": "Read the distance",
+        "prompt": "How many meters long is the checked route from the Library to Town Hall?",
+        "evidence": [
+          "Library to Garden: 2 squares.",
+          "Garden to East path: 4 squares.",
+          "East path to Town Hall: 2 squares. Total: 8 squares.",
+          "Each route square stands for 100 meters."
+        ],
+        "teach": "A map scale connects a map length to a real distance. Multiply the total route squares by the meters per square. Use the given lengths, not a guess from the drawing.",
+        "hints": [
+          "The full route is already counted: 8 squares.",
+          "Each square stands for 100 meters.",
+          "Multiply 8 by 100."
+        ],
+        "explanation": "The route is 800 meters long: 8 squares times 100 meters per square. This gives distance, not an exact arrival time.",
+        "misconception": "Straight-line distance between the endpoints is not the length of a route with turns.",
+        "answer": 800,
+        "unit": "meters",
+        "tolerance": 0.001,
+        "verification": {
+          "operation": "multiply",
+          "operands": [
+            8,
+            100
+          ]
+        }
+      },
+      {
+        "id": "f01-q4",
+        "type": "choice",
+        "skill": "coding",
+        "label": "Check the AI's rule",
+        "prompt": "An AI wrote this route rule. Which case shows that its rule can give a bad answer?",
+        "evidence": [
+          "AI rule: IF path is closed, say 'wait'; ELSE say 'safe to walk'.",
+          "A path can be open but flooded.",
+          "Here, flooded paths are not safe to walk."
+        ],
+        "teach": "An if/else rule chooses between two actions. Check whether it uses enough information. One test case that produces a wrong answer is enough to show a rule needs fixing.",
+        "hints": [
+          "The rule only checks whether the path is closed.",
+          "What does it say about an open path?",
+          "An open, flooded path reaches ELSE, so the rule calls it safe."
+        ],
+        "explanation": "An open, flooded path is a clear failure: the rule says safe when the evidence says unsafe. Add a condition check before recommending a path.",
+        "misconception": "An AI's confident answer does not mean it checked every important condition.",
+        "options": [
+          {
+            "id": "a",
+            "text": "A closed path makes the rule say 'wait'."
+          },
+          {
+            "id": "b",
+            "text": "An open, flooded path makes the rule say 'safe to walk'."
+          },
+          {
+            "id": "c",
+            "text": "An open, checked path makes the rule say 'safe to walk'."
+          },
+          {
+            "id": "d",
+            "text": "A closed, flooded path makes the rule say 'wait'."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f01-q5",
+        "type": "choice",
+        "skill": "communication",
+        "label": "Keep the meeting place clear",
+        "prompt": "Which pickup place is confirmed by the evidence?",
+        "evidence": [
+          "Your parent, reached at their usual number: 'Meet at Town Hall.'",
+          "An old screenshot says 'Old gate pickup'.",
+          "A friend guesses your parent might prefer the Garden."
+        ],
+        "teach": "A direct update from your known contact is stronger than an old screenshot or a guess. If you need to change the meeting place, agree on the change before heading elsewhere.",
+        "hints": [
+          "Look for the direct message from your parent.",
+          "The screenshot is old, and your friend is guessing.",
+          "Your parent confirmed Town Hall."
+        ],
+        "explanation": "Town Hall is the confirmed destination. The other places appear in older information or guesses, not an agreed change.",
+        "misconception": "A suggestion is not the same as an agreed meeting place.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Old gate"
+          },
+          {
+            "id": "b",
+            "text": "Garden"
+          },
+          {
+            "id": "c",
+            "text": "Library"
+          },
+          {
+            "id": "d",
+            "text": "Town Hall"
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "f01-q6",
+        "type": "reflect",
+        "skill": "practical",
+        "label": "When the plan changes again",
+        "prompt": "You reach the Garden and find a new barrier. What would you do next, and why?",
+        "evidence": [
+          "The barrier blocks the checked route.",
+          "You can return safely to the staffed Library.",
+          "Your phone works; your family expects you at Town Hall."
+        ],
+        "teach": "When conditions change, pause and update the plan. More than one choice can work. Explain how yours avoids the blocked path and keeps your family informed.",
+        "hints": [
+          "You do not have to solve the whole route alone.",
+          "You can contact your parent or ask staff from a safe place.",
+          "Explain where you would wait and how your family would learn about the change."
+        ],
+        "explanation": "Returning to the Library and calling is one sound plan. Calling from a safe spot before asking staff about another route can also work. A new route needs checking.",
+        "misconception": "You do not need to push through a barrier just because someone expects you soon.",
+        "exemplar": "I would return to the staffed Library and call my parent. I would explain the new barrier and agree on pickup there or another checked route.",
+        "rubric": [
+          "Avoids the barrier and chooses a safe place or a newly checked route.",
+          "Explains how to update the family or get reliable help before changing the plan."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f02",
+    "title": "The Observation Desk",
+    "theme": "Observation",
+    "subtitle": "Notice details without inventing a story.",
+    "briefing": "Help set up a welcome desk at a community event. Try one relaxed memory round, compare two scene notes, and make a useful report. Study for as long as you want. Remembering a few details well matters more than guessing every detail.",
+    "concept": "Separate what you remember, what you can check, and what you only suspect.",
+    "takeaway": "Useful observation means accurate details and honest gaps, not a perfect memory or a guess about someone's motive.",
+    "questions": [
+      {
+        "id": "f02-q1",
+        "type": "reflect",
+        "skill": "observation",
+        "label": "A quiet memory round",
+        "prompt": "Study the six desk items. Hide them when you are ready, then name three you remember.",
+        "evidence": [
+          "Take as much study time as you want.",
+          "There is no timer or memory score."
+        ],
+        "memory": {
+          "items": [
+            {
+              "label": "Compass",
+              "icon": "compass"
+            },
+            {
+              "label": "Map",
+              "icon": "map"
+            },
+            {
+              "label": "Water bottle",
+              "icon": "bottle"
+            },
+            {
+              "label": "Flashlight",
+              "icon": "flashlight"
+            },
+            {
+              "label": "Key",
+              "icon": "key"
+            },
+            {
+              "label": "Notebook",
+              "icon": "notebook"
+            }
+          ],
+          "prompt": "Name three items you remember. If unsure, say so."
+        },
+        "teach": "Try grouping items by use, or picture where each one sits. Choose your own method. After hiding them, report what you remember rather than filling gaps with guesses.",
+        "hints": [
+          "Picture the rows of cards.",
+          "Think about the groups you made while studying.",
+          "If you cannot recall three, write what you do remember and say where you are unsure."
+        ],
+        "explanation": "Any three displayed items meet the recall goal. Fewer items with an honest note about uncertainty are useful practice too. This round does not measure your general memory ability.",
+        "misconception": "A vivid memory can still have gaps; guessing is not required.",
+        "exemplar": "I remember the map, water bottle, and key.",
+        "rubric": [
+          "Names up to three displayed items, or clearly notes a recall gap without inventing details.",
+          "Keeps remembered details separate from anything marked unsure."
+        ]
+      },
+      {
+        "id": "f02-q2",
+        "type": "choice",
+        "skill": "observation",
+        "label": "Spot the change",
+        "prompt": "Which detail changed between these two desk notes?",
+        "evidence": [
+          "Before: bottle on left; notebook open; flashlight beside notebook.",
+          "After: bottle on left; notebook closed; flashlight beside notebook."
+        ],
+        "teach": "Compare one feature at a time. Check location, condition, and presence separately. A careful comparison can be easier than trying to remember the whole scene at once.",
+        "hints": [
+          "Check each item's position or condition.",
+          "The bottle and flashlight descriptions stay the same.",
+          "The notebook changes from open to closed."
+        ],
+        "explanation": "The notebook was open and is now closed. The notes record no change to the other items.",
+        "misconception": "A change in an item's condition does not mean the item moved.",
+        "options": [
+          {
+            "id": "a",
+            "text": "The bottle moved right."
+          },
+          {
+            "id": "b",
+            "text": "The flashlight disappeared."
+          },
+          {
+            "id": "c",
+            "text": "The notebook closed."
+          },
+          {
+            "id": "d",
+            "text": "The bottle disappeared."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f02-q3",
+        "type": "choice",
+        "skill": "reasoning",
+        "label": "Two notes disagree",
+        "prompt": "What can you safely conclude from these notes?",
+        "evidence": [
+          "Both notes describe the desk at 9:00.",
+          "Lee wrote: 'The key was beside the map.'",
+          "Sam wrote: 'There was no key on the desk.'",
+          "No photo or other record is available."
+        ],
+        "teach": "When accounts disagree, identify the disagreement before choosing a story. A mistake, a missed detail, or a timing error may explain it. Disagreement alone does not prove someone lied.",
+        "hints": [
+          "Focus on the key, which appears in both accounts.",
+          "Can both descriptions be accurate for the same moment?",
+          "The accounts disagree about whether a key was on the desk."
+        ],
+        "explanation": "The accounts conflict about the key. You need more information to know what was there or why the accounts differ.",
+        "misconception": "Two different reports do not tell you which person is wrong or dishonest.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sam stole the key."
+          },
+          {
+            "id": "b",
+            "text": "The accounts disagree about the key."
+          },
+          {
+            "id": "c",
+            "text": "Lee must be lying."
+          },
+          {
+            "id": "d",
+            "text": "The key was definitely beside the map."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f02-q4",
+        "type": "reflect",
+        "skill": "practical",
+        "label": "Check useful equipment",
+        "prompt": "Before lending this flashlight to a helper, what would you check, and why?",
+        "evidence": [
+          "The helper needs a light for a dim storage room.",
+          "The flashlight is on the desk.",
+          "Nobody has checked whether it works today."
+        ],
+        "teach": "Seeing equipment is not the same as knowing it works. A simple check should match the job. If an item fails, replace it or ask the desk leader for help.",
+        "hints": [
+          "What does the helper need the flashlight to do?",
+          "Think about a quick function check, not taking it apart.",
+          "You could switch it on, check the light, and arrange another if it fails."
+        ],
+        "explanation": "Checking that the flashlight switches on and gives useful light is sensible. Checking its condition or arranging a backup also helps. Do not claim it works just because it is present.",
+        "misconception": "An equipment list confirms presence, not readiness.",
+        "exemplar": "I would switch it on and check that it gives a steady light. If it does not, I would ask the leader for a working one.",
+        "rubric": [
+          "Suggests a simple check connected to the helper's need for light.",
+          "Explains what the check establishes or what to do if it fails."
+        ]
+      },
+      {
+        "id": "f02-q5",
+        "type": "choice",
+        "skill": "communication",
+        "label": "Report without a motive",
+        "prompt": "Which report sticks to what you saw?",
+        "evidence": [
+          "At 9:10, a visitor picked up the desk notebook.",
+          "The visitor put it on the nearby shelf.",
+          "You did not hear any conversation about it."
+        ],
+        "teach": "A useful report names the action and location. Words such as 'stole' or 'hid' can add a motive you did not observe. Let the person responsible decide what needs checking.",
+        "hints": [
+          "Look for an action you actually saw.",
+          "You saw where the notebook went, but do not know why.",
+          "Choose the report that gives the time and movement without guessing a motive."
+        ],
+        "explanation": "The factual report gives the time, object, and new location. It does not assume theft, permission, or intent.",
+        "misconception": "Not seeing permission is not proof that permission was missing.",
+        "options": [
+          {
+            "id": "a",
+            "text": "A thief hid our notebook."
+          },
+          {
+            "id": "b",
+            "text": "The visitor was fixing the desk."
+          },
+          {
+            "id": "c",
+            "text": "The visitor wanted us to lose the notebook."
+          },
+          {
+            "id": "d",
+            "text": "At 9:10, a visitor moved the notebook from the desk to the nearby shelf."
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "f02-q6",
+        "type": "reflect",
+        "skill": "observation",
+        "label": "Write your desk note",
+        "prompt": "Write one observed fact, one thing you do not know, and one useful next step.",
+        "evidence": [
+          "The notebook is now on the nearby shelf.",
+          "The desk leader is looking for it.",
+          "You do not know why the visitor moved it."
+        ],
+        "teach": "An honest gap makes a report stronger, not weaker. Pair what you know with a useful action. You can help find an item without deciding why someone moved it.",
+        "hints": [
+          "Where is the notebook now?",
+          "What do you not know about the move?",
+          "Tell the leader the location; you do not need to investigate the visitor."
+        ],
+        "explanation": "A good note can simply locate the notebook, leave the motive unknown, and tell the leader. Asking whether it belongs back on the desk is another useful step.",
+        "misconception": "Helping does not require solving every unknown or questioning a visitor.",
+        "exemplar": "The notebook is on the shelf. I do not know why it was moved. I would tell the desk leader where it is.",
+        "rubric": [
+          "States the notebook's known location and marks the reason for moving it as unknown.",
+          "Suggests a relevant, respectful next step, such as telling the leader or asking where it belongs."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f03",
+    "title": "A Conversation That Asks Too Much",
+    "theme": "Privacy",
+    "subtitle": "Be friendly without giving away your routine.",
+    "briefing": "At a community event, a friendly conversation turns toward your school, pickup routine, and family. Practice setting a boundary and checking an unexpected pickup claim. You do not have to decide whether someone is a bad person to keep private details private.",
+    "concept": "Protect private details and check authority through a contact you already trust.",
+    "takeaway": "You can pause, keep routine details private, and verify a request without accusing anyone.",
+    "questions": [
+      {
+        "id": "f03-q1",
+        "type": "choice",
+        "skill": "communication",
+        "label": "Notice the private detail",
+        "prompt": "Which question asks for a private routine rather than a general opinion?",
+        "evidence": [
+          "You have just met this person.",
+          "You have not agreed to share your schedule."
+        ],
+        "teach": "A routine is something you do regularly. Exact pickup times, routes, and times when nobody is home can reveal where you or your family will be. You may keep those private.",
+        "hints": [
+          "Look for a question about your exact schedule.",
+          "A favorite activity is different from when you regularly leave.",
+          "The question about your daily pickup time asks for a routine."
+        ],
+        "explanation": "An exact daily pickup time reveals part of your routine. You can decline it even if the person seems friendly.",
+        "misconception": "A friendly tone does not make every question appropriate to answer.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Which game at the event did you enjoy?"
+          },
+          {
+            "id": "b",
+            "text": "Do you prefer drawing or music?"
+          },
+          {
+            "id": "c",
+            "text": "What exact time are you picked up here every day?"
+          },
+          {
+            "id": "d",
+            "text": "Was the event fun?"
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f03-q2",
+        "type": "choice",
+        "skill": "practical",
+        "label": "Check the pickup claim",
+        "prompt": "Which step checks this pickup claim through a source you already trust?",
+        "evidence": [
+          "Someone you do not know says your parent sent them to collect you.",
+          "They offer a new phone number to confirm their story.",
+          "You have your parent's usual number and can stay with event staff."
+        ],
+        "teach": "To verify means to check a claim. Use a contact method you already know, not one supplied by the person making the claim. Stay with trusted staff while checking.",
+        "hints": [
+          "The offered number comes from the person whose claim needs checking.",
+          "Use the contact you had before this conversation.",
+          "Call your parent's usual number while staying with staff."
+        ],
+        "explanation": "Calling the known number checks the claim independently. The offered number, a familiar family name, or a confident manner cannot do that.",
+        "misconception": "Knowing a family detail does not prove someone has pickup permission.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Call your parent's usual number while staying with event staff."
+          },
+          {
+            "id": "b",
+            "text": "Use only the number the person gives you."
+          },
+          {
+            "id": "c",
+            "text": "Go with them if they know your parent's name."
+          },
+          {
+            "id": "d",
+            "text": "Go with them if they sound certain."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "f03-q3",
+        "type": "reflect",
+        "skill": "reasoning",
+        "label": "Use a hunch carefully",
+        "prompt": "The conversation feels wrong. What could you do without claiming to know the person's motive?",
+        "evidence": [
+          "The person keeps asking where your family lives.",
+          "You already said you do not share that.",
+          "An event help desk is nearby."
+        ],
+        "teach": "A hunch can be a reason to pause or get support. It is not proof of a motive. Repeated questions after a clear boundary give you a concrete reason to end the conversation.",
+        "hints": [
+          "You can act without proving someone is dangerous.",
+          "Think about ending the conversation or moving to the help desk.",
+          "Explain your boundary and next step, while leaving the motive unknown."
+        ],
+        "explanation": "Ending the conversation, staying near trusted people, or asking staff for help can all fit. You need not accuse the person or keep answering until you feel certain.",
+        "misconception": "You do not need proof of bad intent before setting a boundary.",
+        "exemplar": "I would say I am not sharing that and go to the help desk. I do not know their motive, but they kept pushing after I said no.",
+        "rubric": [
+          "Chooses a proportionate boundary or support step that does not require confrontation.",
+          "Uses the repeated questions as a reason to pause without claiming certainty about motive."
+        ]
+      },
+      {
+        "id": "f03-q4",
+        "type": "choice",
+        "skill": "practical",
+        "label": "Dress for the day",
+        "prompt": "Which choice best fits the weather, walking, and keeping valuables put away?",
+        "evidence": [
+          "You will walk around an outdoor event.",
+          "Cool rain is expected.",
+          "You do not need jewelry or expensive electronics for the activities."
+        ],
+        "teach": "Choose ordinary clothes that fit the weather and activity. Leave unnecessary valuables at home or secured out of sight. This is about comfort and reducing avoidable loss, not judging people by appearance.",
+        "hints": [
+          "Look for something suitable for rain and walking.",
+          "You do not need to display or carry extra valuables.",
+          "A rain jacket, walking shoes, and leaving extra valuables home match all three needs."
+        ],
+        "explanation": "A rain jacket and comfortable walking shoes fit the conditions. Leaving unnecessary valuables at home reduces things to lose or worry about.",
+        "misconception": "Expensive gear is not what makes an everyday plan sensible.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Wear slippery shoes and carry extra jewelry."
+          },
+          {
+            "id": "b",
+            "text": "Skip a jacket so you can carry more electronics."
+          },
+          {
+            "id": "c",
+            "text": "Wear a rain jacket and walking shoes; leave unnecessary valuables home."
+          },
+          {
+            "id": "d",
+            "text": "Display expensive gear so everyone knows it belongs to you."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f03-q5",
+        "type": "choice",
+        "skill": "communication",
+        "label": "Keep the boundary short",
+        "prompt": "Which reply keeps your home routine private without accusing or making up a story?",
+        "evidence": [
+          "A new acquaintance asks when your house is usually empty.",
+          "You do not want to share that information."
+        ],
+        "teach": "A short boundary is enough. You do not owe an explanation, a replacement detail, or a made-up schedule. If someone keeps pushing, end the conversation and get support.",
+        "hints": [
+          "Look for a reply that shares no schedule.",
+          "You can say no without calling anyone a criminal.",
+          "'I do not share our home schedule' sets a clear boundary."
+        ],
+        "explanation": "The direct boundary protects the information without guessing the person's intent. A false schedule still turns the exchange into a discussion of private routines.",
+        "misconception": "Being polite does not require answering a private question.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Usually after school, but please keep it secret."
+          },
+          {
+            "id": "b",
+            "text": "I do not share our home schedule."
+          },
+          {
+            "id": "c",
+            "text": "You are definitely planning a crime."
+          },
+          {
+            "id": "d",
+            "text": "I will make up a schedule for you."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f03-q6",
+        "type": "reflect",
+        "skill": "communication",
+        "label": "Choose your own words",
+        "prompt": "Write a short reply and your next step if this person keeps pushing.",
+        "evidence": [
+          "Someone you just met asks for your live location to 'help with pickup'.",
+          "Your parent has not asked you to share it.",
+          "Trusted event staff are nearby."
+        ],
+        "teach": "Live location shares where you are as you move. You can refuse a new request and check with your family through your normal contact. Choose words you would actually use.",
+        "hints": [
+          "Keep the reply brief and leave out your location.",
+          "You can check with your parent instead of accepting the request.",
+          "If pressure continues, end the conversation and get staff support."
+        ],
+        "explanation": "Many replies work: 'No thanks,' 'I will check with my parent,' or a direct privacy boundary. A useful next step reduces pressure and uses a known contact or trusted staff.",
+        "misconception": "Someone offering help does not automatically need access to your location.",
+        "exemplar": "'No thanks. I will contact my parent myself.' If they keep pushing, I would end the chat and stay with event staff while I call.",
+        "rubric": [
+          "Declines or pauses location sharing without giving away another private detail.",
+          "Names a sensible next step if pressure continues, such as ending contact or getting trusted support."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f04",
+    "title": "Read the Room",
+    "theme": "Situational awareness",
+    "subtitle": "Notice useful changes and choose a calm next step.",
+    "briefing": "You are waiting for a school performance in a busy hall. Notice signs, paths, and changes around you without watching every person. The aim is to leave yourself sensible options, not to predict danger from a face or a feeling.",
+    "concept": "Notice what changes, consider more than one cause, and match your action to the evidence.",
+    "takeaway": "Awareness is a calm check of your surroundings. Use clear instructions and proportionate actions, not guesses about strangers.",
+    "questions": [
+      {
+        "id": "f04-q1",
+        "type": "choice",
+        "skill": "observation",
+        "label": "Find the usable path",
+        "prompt": "Which route is clear and marked as an exit?",
+        "evidence": [
+          "Left: EXIT sign over a door; boxes block the aisle leading to it.",
+          "Right: EXIT sign over a door; the aisle to it is clear.",
+          "Back: an unmarked door says STAFF ONLY."
+        ],
+        "teach": "An exit sign shows a route intended for leaving. Also check whether you can reach it. A marked door behind a blocked aisle is not the same as a clear exit route.",
+        "hints": [
+          "Look for both an exit sign and a clear approach.",
+          "The boxes block the left aisle.",
+          "The right route has an EXIT sign and a clear aisle."
+        ],
+        "explanation": "The right exit route has both the sign and a clear path. The blocked aisle should be reported to staff, not treated as clear because its door has a sign.",
+        "misconception": "Spotting an exit door alone does not establish that its approach is usable.",
+        "options": [
+          {
+            "id": "a",
+            "text": "The left exit route"
+          },
+          {
+            "id": "b",
+            "text": "The right exit route"
+          },
+          {
+            "id": "c",
+            "text": "The staff-only door"
+          },
+          {
+            "id": "d",
+            "text": "All three routes are clearly usable exits."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f04-q2",
+        "type": "reflect",
+        "skill": "reasoning",
+        "label": "A crowd starts moving",
+        "prompt": "People near the lobby begin moving quickly. What would you check, and what calm step could you take?",
+        "evidence": [
+          "You cannot yet see why they are moving.",
+          "There is no alarm or announcement.",
+          "You are beside a clear side aisle, near an usher."
+        ],
+        "teach": "Crowd movement can have several causes. Look for direct information while keeping space to move. You can ask nearby staff without pushing into the crowd or declaring an emergency.",
+        "hints": [
+          "What is known, and what is still missing?",
+          "An usher may know whether doors just opened or something happened.",
+          "Stay out of the moving crowd, keep the aisle clear, and ask the usher what changed."
+        ],
+        "explanation": "Checking an announcement or asking the usher while keeping clear of the crowd is sensible. If a warning or visible hazard appears, that new evidence changes the next step.",
+        "misconception": "Fast movement alone does not tell you the cause, but you can still create space and check.",
+        "exemplar": "I would stay beside the clear aisle without blocking it and ask the usher what happened. The crowd might be heading for newly opened doors, but I do not know yet.",
+        "rubric": [
+          "Seeks direct information without assuming the crowd's cause.",
+          "Chooses a calm action that preserves space and avoids pushing into or confronting people."
+        ]
+      },
+      {
+        "id": "f04-q3",
+        "type": "reflect",
+        "skill": "reasoning",
+        "label": "A change is not a verdict",
+        "prompt": "Why might the student be fidgeting? Give your best guess and one way to check it.",
+        "evidence": [
+          "A student sat still earlier and now taps a foot and rubs their hands.",
+          "The hall feels cold, and the performance is about to start.",
+          "You have not spoken with the student."
+        ],
+        "teach": "Use the setting to make a reasonable guess. Cold and pre-show nerves both fit here. Your guess can guide a friendly question without becoming a verdict.",
+        "hints": [
+          "What do the cold room and upcoming performance suggest?",
+          "Choose an explanation, then say which clue supports it.",
+          "You could ask whether they are cold or nervous. Stay open to a different answer."
+        ],
+        "explanation": "Cold or nerves are both sensible guesses. A useful answer connects a clue to a guess and explains how to check it. You do not need certainty before asking a kind question.",
+        "misconception": "Not knowing for sure does not mean you cannot make a useful guess.",
+        "exemplar": "I would guess nerves because the show is about to start, though the cold room could explain it too. I could ask how they are feeling.",
+        "rubric": [
+          "Connects a plausible guess to a clue in the scene.",
+          "Suggests a respectful way to check it and allows for another explanation."
+        ]
+      },
+      {
+        "id": "f04-q4",
+        "type": "choice",
+        "skill": "practical",
+        "label": "Use the clear instruction",
+        "prompt": "Which action follows the new instruction without using the blocked aisle?",
+        "evidence": [
+          "An alarm sounds.",
+          "An usher says, 'Leave by the right exit. Walk and keep moving.'",
+          "The right aisle is clear; the left aisle is still blocked."
+        ],
+        "teach": "Clear alarms and staff instructions carry more weight than a guess about the crowd. Follow the usable route, walk, and avoid stopping in doorways. Leave bags behind if collecting them delays you.",
+        "hints": [
+          "You now have a direct instruction, not just a crowd movement.",
+          "The usher names the right exit.",
+          "Walk along the clear right aisle and keep the doorway moving."
+        ],
+        "explanation": "Walking out by the clear right exit follows the instruction. Stopping in the doorway, collecting items elsewhere, or pushing through the blocked aisle adds avoidable problems.",
+        "misconception": "You do not need to identify the alarm's cause before following a clear instruction to leave.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Walk out by the right exit and keep the doorway clear."
+          },
+          {
+            "id": "b",
+            "text": "Stop in the exit doorway to message friends."
+          },
+          {
+            "id": "c",
+            "text": "Push the boxes aside and use the left aisle."
+          },
+          {
+            "id": "d",
+            "text": "Return to another room to collect a bag first."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "f04-q5",
+        "type": "choice",
+        "skill": "communication",
+        "label": "Make a useful report",
+        "prompt": "Before the alarm, which report would help staff deal with the blocked aisle?",
+        "evidence": [
+          "Boxes are stacked in the left exit aisle.",
+          "You do not know who put them there.",
+          "An usher is nearby."
+        ],
+        "teach": "Report the location and problem to someone who can act. You do not need to identify who caused it. Keep your message specific enough that the person can find the problem.",
+        "hints": [
+          "Name the blocked route, not a person to blame.",
+          "The usher needs to know what is where.",
+          "'Boxes are blocking the left exit aisle' gives both facts."
+        ],
+        "explanation": "The specific report lets the usher locate the blockage. It avoids blame and does not require you to move a stack of boxes yourself.",
+        "misconception": "A useful safety report does not need a suspect or a theory.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Someone here must be careless."
+          },
+          {
+            "id": "b",
+            "text": "The whole building is unsafe."
+          },
+          {
+            "id": "c",
+            "text": "Boxes are blocking the left exit aisle."
+          },
+          {
+            "id": "d",
+            "text": "I know who caused this, even though I did not see it."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f04-q6",
+        "type": "reflect",
+        "skill": "practical",
+        "label": "Choose a small precaution",
+        "prompt": "You feel uneasy near a crowded doorway. What small precaution could you take, and what would make you change plans?",
+        "evidence": [
+          "People are gathering at the doorway.",
+          "There is no alarm, threat, or visible injury.",
+          "A less crowded waiting area and an usher are nearby."
+        ],
+        "teach": "Match your action to what you know. A small move to give yourself room can be reasonable without assuming danger. Decide what new information would call for a different response.",
+        "hints": [
+          "You can give yourself room without calling it an emergency.",
+          "Consider the quieter waiting area or a question to the usher.",
+          "Name a real change, such as an alarm, blocked route, or staff instruction, that would alter your plan."
+        ],
+        "explanation": "Waiting in the less crowded area or checking with the usher are proportionate options. A warning, worsening crowd pressure, or changed route conditions could justify leaving or seeking help.",
+        "misconception": "Feeling uneasy is neither proof of danger nor a reason you must ignore your options.",
+        "exemplar": "I would wait in the less crowded area and keep the walkway clear. If staff told us to leave or the crowd began pushing, I would follow the clear exit route.",
+        "rubric": [
+          "Chooses a modest precaution that fits the limited evidence and does not confront anyone.",
+          "Names a relevant new observation or instruction that would change the plan."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f05",
+    "title": "A Clear Message",
+    "theme": "Communication",
+    "subtitle": "Say where you are, what changed, and what you need.",
+    "briefing": "Heavy rain changes the family pickup plan. Practice a clear message, plan for no signal, and check whether a simple code keeps anything secret. Short and useful beats dramatic. Finish by writing a message in your own words.",
+    "concept": "Give a usable location, the important change, and a clear request; agree on a fallback before contact fails.",
+    "takeaway": "Clear messages and an agreed backup plan help people reconnect. A code is not automatically private.",
+    "sources": [
+      {
+        "title": "Ready.gov: Make a Plan",
+        "url": "https://www.ready.gov/plan"
+      }
+    ],
+    "questions": [
+      {
+        "id": "f05-q1",
+        "type": "choice",
+        "skill": "communication",
+        "label": "Make the message useful",
+        "prompt": "Which message gives your location, the change, and what you need?",
+        "evidence": [
+          "You are inside Oak Library at the front desk.",
+          "Rain has closed the outdoor pickup area.",
+          "You need your parent to confirm a new pickup plan."
+        ],
+        "teach": "A useful message answers three questions: Where are you? What happened? What do you need? Start with the facts the receiver needs to act, not a long account of your day.",
+        "hints": [
+          "Check for all three parts.",
+          "'Here' and 'something happened' do not identify the place or change.",
+          "Look for Oak Library, the closed pickup area, and a request to confirm pickup."
+        ],
+        "explanation": "The complete message lets your parent locate you, understand the change, and know what response you need.",
+        "misconception": "A short message is only useful if it includes the important details.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Something happened. Call me."
+          },
+          {
+            "id": "b",
+            "text": "At Oak Library front desk. Outdoor pickup closed by rain. Please confirm a new pickup plan."
+          },
+          {
+            "id": "c",
+            "text": "I am here. Where are you?"
+          },
+          {
+            "id": "d",
+            "text": "It has been a very rainy afternoon."
+          }
+        ],
+        "answer": "b"
+      },
+      {
+        "id": "f05-q2",
+        "type": "choice",
+        "skill": "navigation",
+        "label": "Use a findable location",
+        "prompt": "Which location could your parent use without guessing what 'here' means?",
+        "evidence": [
+          "The agreed building is Oak Library.",
+          "It has a front entrance and a separate rear entrance.",
+          "You are waiting inside at the front desk."
+        ],
+        "teach": "Name a place the receiver can identify. Add the entrance, floor, or nearby fixed feature if it matters. Avoid directions based on which way you happen to be facing.",
+        "hints": [
+          "The building alone may not identify the right entrance.",
+          "Use the fixed place where you are waiting.",
+          "The front desk inside Oak Library is a specific, findable location."
+        ],
+        "explanation": "'Inside Oak Library at the front desk' identifies both the building and the waiting point. 'Behind me' depends on your position, which the receiver cannot see.",
+        "misconception": "A location clear to the sender may not be clear to the receiver.",
+        "options": [
+          {
+            "id": "a",
+            "text": "Here by that door"
+          },
+          {
+            "id": "b",
+            "text": "Behind me"
+          },
+          {
+            "id": "c",
+            "text": "Somewhere near the building"
+          },
+          {
+            "id": "d",
+            "text": "Inside Oak Library at the front desk"
+          }
+        ],
+        "answer": "d"
+      },
+      {
+        "id": "f05-q3",
+        "type": "reflect",
+        "skill": "practical",
+        "label": "Plan before the signal fails",
+        "prompt": "What should your family agree on before this trip in case phones lose signal?",
+        "evidence": [
+          "You may be separated during the event.",
+          "The family can choose a meeting point and backup contact now.",
+          "Any meeting point must be reachable and safe."
+        ],
+        "teach": "A fallback is a plan used if the first plan stops working. Agree on a familiar meeting place, who to contact, and what to do if that place is unavailable. Keep contact details on paper too.",
+        "hints": [
+          "An agreement made now still works when a message cannot get through.",
+          "Choose both a meeting place and a way to get help if it cannot be reached.",
+          "Include a safe backup place, trusted contact, or staffed help point, with clear conditions for using it."
+        ],
+        "explanation": "Different families need different plans. A useful answer makes the meeting point clear and covers a failed location or lost contact. Agree on it together rather than choosing a surprise destination later.",
+        "misconception": "'We will just call' is not a complete plan for having no signal.",
+        "exemplar": "We would agree to meet at the staffed information desk if separated. We would also choose a safe backup place if that desk closes and carry our contact numbers on paper.",
+        "rubric": [
+          "Suggests agreeing on a clear, safe meeting point before separation.",
+          "Includes a practical backup for an unavailable meeting point or lost phone contact."
+        ]
+      },
+      {
+        "id": "f05-q4",
+        "type": "choice",
+        "skill": "communication",
+        "label": "A code is not a lock",
+        "prompt": "Does calling the library 'Blue' keep the meeting place secret from someone holding this card?",
+        "evidence": [
+          "The family's card says: 'Blue means Oak Library.'",
+          "A message says: 'Meet at Blue.'",
+          "Another person can read both the card and the message."
+        ],
+        "teach": "A code can replace a place name with a short label. Encryption scrambles a message using a key so only intended readers can recover it. A visible code list does not protect a location.",
+        "hints": [
+          "What does the card let the reader look up?",
+          "The person has both the message and the meaning of Blue.",
+          "They can translate Blue into Oak Library."
+        ],
+        "explanation": "No. Anyone with this card can read Blue as Oak Library. The short label might be convenient, but in these conditions it provides no secrecy.",
+        "misconception": "Changing a name into a code word does not automatically make a message private.",
+        "options": [
+          {
+            "id": "a",
+            "text": "No. The card tells them that Blue means Oak Library."
+          },
+          {
+            "id": "b",
+            "text": "Yes. Any color word makes a message secret."
+          },
+          {
+            "id": "c",
+            "text": "Yes. Short messages cannot be understood by others."
+          },
+          {
+            "id": "d",
+            "text": "Yes. Only family members can read a code list."
+          }
+        ],
+        "answer": "a"
+      },
+      {
+        "id": "f05-q5",
+        "type": "choice",
+        "skill": "communication",
+        "label": "Make a letter clear",
+        "prompt": "Which reply makes the letter in 'Desk B' clearer on this noisy call?",
+        "evidence": [
+          "You are explaining which help desk you can see.",
+          "The caller asks, 'Was that B or D?'",
+          "You mean the letter B."
+        ],
+        "teach": "On a noisy call, give a familiar word beginning with the letter: 'B as in Bravo.' Radio users often use a shared word list. You can use a clear everyday word without memorizing the whole list.",
+        "hints": [
+          "The caller needs the letter, not a louder version of the whole story.",
+          "Choose a word that starts with B.",
+          "'B as in Bravo' clearly identifies B."
+        ],
+        "explanation": "'B as in Bravo' separates B from similar-sounding letters. If needed, ask the caller to repeat the location back so you can check it.",
+        "misconception": "Repeating the same unclear sound is not always enough to fix a misunderstanding.",
+        "options": [
+          {
+            "id": "a",
+            "text": "The desk over here."
+          },
+          {
+            "id": "b",
+            "text": "D as in Delta."
+          },
+          {
+            "id": "c",
+            "text": "Desk B, B as in Bravo."
+          },
+          {
+            "id": "d",
+            "text": "You should know what I mean."
+          }
+        ],
+        "answer": "c"
+      },
+      {
+        "id": "f05-q6",
+        "type": "reflect",
+        "skill": "communication",
+        "label": "Send your own message",
+        "prompt": "Write a short message to your parent. Include where you are, what changed, and what you need.",
+        "evidence": [
+          "You are inside Pine Community Center at the information desk.",
+          "The outdoor event ended early because of heavy rain.",
+          "You are with event staff and need pickup instructions.",
+          "Your phone still works."
+        ],
+        "teach": "Use your own words. Two or three short sentences can carry the whole message. Ask for confirmation rather than assuming your parent has read it or agreed to a new plan.",
+        "hints": [
+          "Start with Pine Community Center and the information desk.",
+          "State that rain ended the event early.",
+          "Say you are with staff and ask for pickup instructions or confirmation."
+        ],
+        "explanation": "Many phrasings work if the parent can find you, understand the change, and see the request. Keep waiting somewhere safe while confirming the plan rather than sending a message and guessing.",
+        "misconception": "Sending a message is not the same as knowing the receiver saw it.",
+        "exemplar": "I am inside Pine Community Center at the information desk with event staff. Rain ended the event early. Please confirm where and when you will pick me up.",
+        "rubric": [
+          "Names the building and information desk, and explains the early finish due to rain.",
+          "Asks for pickup instructions or confirmation without assuming a reply has already arrived."
+        ]
+      }
+    ]
+  }
+]
